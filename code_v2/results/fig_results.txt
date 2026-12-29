@@ -1,0 +1,9 @@
+kappa 32, p 32: profile inside the trunk band 2.3222688519153023e-05 0.0004166950892852796 mode 33 0.11839639535161169 bound 0.1183964795875792
+p 8 bound 1.048885879029586 norm 1.0488858790387217
+p 10 bound 0.9662932294757829 norm 0.9662932299402709
+p 32 bound 0.1183964795875792 norm 0.11839653375724372
+kappa 64: end to end, amplified modes with gamma < 1: 4  trunk objective, max over amplified modes 0.0008765261729789224
+layered2.25 24 median 1.007 max 4.13 floor max 1.012
+layered2.25 input median 1.0 max 1.08 floor max 1.0
+layered9 24 median 1.295 max 67.99 floor max 1.515
+layered9 input median 1.003 max 10.47 floor max 1.002

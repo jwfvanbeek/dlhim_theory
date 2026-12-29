@@ -1,0 +1,72 @@
+seed 0 from galerkin, step 0.001: bound 0.6476 floor 0.6479, rms entry of G 0.5
+  start: norm 0.7567 rho 0.5985 J_T 0.0313
+  step 500: norm 0.6479 rho 0.5968 J_T 8.07e-06
+  step 1000: norm 0.6479 rho 0.5968 J_T 1.93e-06
+  step 2000: norm 0.6479 rho 0.5968 J_T 4.96e-07
+  [28 s]
+seed 1 from galerkin, step 0.001: bound 0.6476 floor 0.6481, rms entry of G 0.5
+  start: norm 0.7530 rho 0.5981 J_T 0.0296
+  step 500: norm 0.6481 rho 0.5958 J_T 7.18e-06
+  step 1000: norm 0.6481 rho 0.5958 J_T 1.67e-06
+  step 2000: norm 0.6481 rho 0.5958 J_T 4.37e-07
+  [28 s]
+seed 2 from galerkin, step 0.001: bound 0.6476 floor 0.6482, rms entry of G 0.5
+  start: norm 0.7726 rho 0.5994 J_T 0.0321
+  step 500: norm 0.6482 rho 0.5965 J_T 8.64e-06
+  step 1000: norm 0.6482 rho 0.5965 J_T 1.97e-06
+  step 2000: norm 0.6482 rho 0.5965 J_T 5.16e-07
+  [28 s]
+seed 3 from galerkin, step 0.001: bound 0.6476 floor 0.6486, rms entry of G 0.5
+  start: norm 0.7674 rho 0.5992 J_T 0.0316
+  step 500: norm 0.6486 rho 0.5975 J_T 8.41e-06
+  step 1000: norm 0.6486 rho 0.5975 J_T 2e-06
+  step 2000: norm 0.6486 rho 0.5975 J_T 5.11e-07
+  [28 s]
+seed 4 from galerkin, step 0.001: bound 0.6476 floor 0.6479, rms entry of G 0.5
+  start: norm 0.7518 rho 0.5990 J_T 0.0292
+  step 500: norm 0.6479 rho 0.5962 J_T 7.5e-06
+  step 1000: norm 0.6479 rho 0.5962 J_T 1.76e-06
+  step 2000: norm 0.6479 rho 0.5962 J_T 4.41e-07
+  [27 s]
+seed 5 from galerkin, step 0.001: bound 0.6476 floor 0.6481, rms entry of G 0.5
+  start: norm 0.7654 rho 0.5970 J_T 0.0313
+  step 500: norm 0.6481 rho 0.5948 J_T 9.1e-06
+  step 1000: norm 0.6481 rho 0.5948 J_T 2.08e-06
+  step 2000: norm 0.6481 rho 0.5948 J_T 5.02e-07
+  [27 s]
+seed 6 from galerkin, step 0.001: bound 0.6476 floor 0.6478, rms entry of G 0.5
+  start: norm 0.7614 rho 0.5969 J_T 0.0312
+  step 500: norm 0.6478 rho 0.5960 J_T 7.97e-06
+  step 1000: norm 0.6478 rho 0.5960 J_T 1.83e-06
+  step 2000: norm 0.6478 rho 0.5960 J_T 4.65e-07
+  [28 s]
+seed 7 from galerkin, step 0.001: bound 0.6476 floor 0.6477, rms entry of G 0.5
+  start: norm 0.7691 rho 0.5997 J_T 0.0308
+  step 500: norm 0.6477 rho 0.5967 J_T 8.51e-06
+  step 1000: norm 0.6477 rho 0.5967 J_T 1.86e-06
+  step 2000: norm 0.6477 rho 0.5967 J_T 4.98e-07
+  [28 s]
+seed 0 from zero, step 0.001: bound 0.6476 floor 0.6479, rms entry of G 0
+  start: norm 1.3452 rho 1.3080 J_T 0.786
+  step 2000: norm 0.6480 rho 0.5972 J_T 0.000814
+  step 4000: norm 0.6479 rho 0.5968 J_T 1.29e-05
+  step 8000: norm 0.6479 rho 0.5968 J_T 7.58e-07
+  [85 s]
+seed 1 from zero, step 0.001: bound 0.6476 floor 0.6481, rms entry of G 0
+  start: norm 1.3452 rho 1.3080 J_T 0.786
+  step 2000: norm 0.6481 rho 0.5958 J_T 0.000573
+  step 4000: norm 0.6481 rho 0.5958 J_T 1.25e-05
+  step 8000: norm 0.6481 rho 0.5958 J_T 7.53e-07
+  [86 s]
+seed 2 from zero, step 0.001: bound 0.6476 floor 0.6482, rms entry of G 0
+  start: norm 1.3452 rho 1.3080 J_T 0.785
+  step 2000: norm 0.6482 rho 0.5969 J_T 0.000701
+  step 4000: norm 0.6482 rho 0.5965 J_T 1.25e-05
+  step 8000: norm 0.6482 rho 0.5965 J_T 7.21e-07
+  [86 s]
+seed 3 from zero, step 0.001: bound 0.6476 floor 0.6486, rms entry of G 0
+  start: norm 1.3452 rho 1.3080 J_T 0.785
+  step 2000: norm 0.6486 rho 0.5976 J_T 0.00106
+  step 4000: norm 0.6486 rho 0.5975 J_T 1.25e-05
+  step 8000: norm 0.6486 rho 0.5975 J_T 7.2e-07
+  [86 s]

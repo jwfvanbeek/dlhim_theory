@@ -1,0 +1,40 @@
+--- Tables 2 and 3
+1D Dirichlet kappa=16            p= 16 bound=0.101461  modes |s|>1: 5  sing. values >=1: 5
+1D Dirichlet kappa=32            p= 32 bound=0.118396  modes |s|>1: 10  sing. values >=1: 10
+1D Dirichlet kappa=64            p= 64 bound=0.127616  modes |s|>1: 20  sing. values >=1: 20
+1D Dirichlet kappa=64            p= 32 bound=0.706415  modes |s|>1: 20  sing. values >=1: 20
+1D Sommerfeld kappa=16           p= 16 bound=0.118203  modes |s|>1: 5  sing. values >=1: 5
+1D Sommerfeld kappa=32           p= 32 bound=0.127509  modes |s|>1: 10  sing. values >=1: 10
+1D Sommerfeld kappa=24           p= 32 bound=0.117507  modes |s|>1: 7  sing. values >=1: 8
+2D Dirichlet kappa=12            p= 32 bound=0.4905  modes |s|>1: 8  sing. values >=1: 8
+2D absorbing kappa=12            p= 32 bound=0.647553  modes |s|>1: 10  sing. values >=1: 15
+2D absorbing kappa=12            p= 64 bound=0.28161  modes |s|>1: 10  sing. values >=1: 15
+--- Table 7
+1D Poisson N=63                  p= 32 bound=1.65315e-05  modes |s|>1: 0  sing. values >=1: 0
+1D Poisson N=127                 p= 32 bound=0.0983739  modes |s|>1: 0  sing. values >=1: 0
+1D Poisson N=255                 p= 32 bound=0.57446  modes |s|>1: 0  sing. values >=1: 0
+1D Poisson N=511                 p= 32 bound=0.87185  modes |s|>1: 0  sing. values >=1: 0
+2D Poisson 31x31                 p= 32 bound=0.370734  modes |s|>1: 0  sing. values >=1: 0
+2D Poisson 63x63 (closed form) 0.7845297735662891
+--- Section 5.3
+kappa=32, N=127                  p=  8 bound=1.04889  modes |s|>1: 10  sing. values >=1: 10
+kappa=32, N=127                  p= 10 bound=0.966293  modes |s|>1: 10  sing. values >=1: 10
+kappa=32, N=127                  p= 13 bound=0.827788  modes |s|>1: 10  sing. values >=1: 10
+kappa=32, N=63, nu=10            p= 16 bound=0.185589  modes |s|>1: 10  sing. values >=1: 10
+    amplification 1.05 to 2.46, weakest mode 2.87 % of tr
+kappa=32, N=63, nu=20            p= 16 bound=0.0344434  modes |s|>1: 10  sing. values >=1: 10
+    amplification 1.11 to 6.07, weakest mode 0.751 % of tr
+kappa=32, N=63, nu=40            p= 16 bound=0.00118635  modes |s|>1: 10  sing. values >=1: 10
+    amplification 1.23 to 36.8, weakest mode 0.0361 % of tr
+--- Section 5.5, 81 wavenumbers in [16,32]
+smooth         amplified 5-10, min|1-s| 2.7e-05, bound 0.103-0.118
+layered 2.25   amplified 6-12, min|1-s| 1.2e-05, bound 0.106-0.133
+layered 9      amplified 10-20, min|1-s| 5.3e-05, bound 0.124-0.258
+--- Appendix C.1, sensors at the midpoints of m equal cells
+N=63 m=32: 0.0006736
+N=127 m=32: 0.1122
+N=127 m=64: 0.001372
+N=255 m=32: 0.9947
+N=255 m=64: 0.1135
+N=511 m=32: 0.9998
+N=511 m=64: 0.9987

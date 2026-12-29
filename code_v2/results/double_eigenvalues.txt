@@ -1,0 +1,2 @@
+1D Sommerfeld kappa=32: 0 of 128 eigenvalues repeated; cond(Psi) as returned by eig 11.1, with orthonormal bases of the eigenspaces 11.1
+2D absorbing kappa=12: 992 of 1024 eigenvalues repeated; cond(Psi) as returned by eig 23.1, with orthonormal bases of the eigenspaces 10.9

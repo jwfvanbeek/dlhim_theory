@@ -1,0 +1,3 @@
+smoothing alone rho 1.308 norm 1.345 err after 3: 1.06, 12: 4.22
+untrained trunk rho 0.932 norm 2.415 err after 3: 0.333, 12: 0.0946
+trained trunk rho 0.598 norm 0.753 err after 3: 0.0419, 12: 0.000339

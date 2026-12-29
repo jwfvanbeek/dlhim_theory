@@ -1,0 +1,40 @@
+=== run in the assistant's session, 26 November 2026 (two processes; OMP_NUM_THREADS=1)
+exp33 deeponet, tanh trunk: minibatch 32, 100000 steps
+   error    seed 0 (66 s): learned  8 | rho 0.516 | peak 0.516 at  9 | repr gap 0.157 (13) | branch gap 0.514 (9) | representable 13 | Galerkin on this trunk: rho 0.202
+   error    seed 1 (63 s): learned  8 | rho 0.517 | peak 0.515 at  9 | repr gap 0.208 (13) | branch gap 0.515 (9) | representable 12 | Galerkin on this trunk: rho 0.208
+   error    seed 2 (63 s): learned  7 | rho 0.587 | peak 0.586 at  8 | repr gap 0.205 (13) | branch gap 0.586 (8) | representable 11 | Galerkin on this trunk: rho 0.268
+   error    medians over 3 seeds: learned 8, rho 0.517, peak 0.516
+   energy   seed 0 (67 s): learned 21 | rho 0.017 | peak 0.023 at  5 | repr gap 0.006 (17) | branch gap 0.023 (5) | representable 24 | Galerkin on this trunk: rho 0.006
+   energy   seed 1 (65 s): learned 18 | rho 0.047 | peak 0.041 at 18 | repr gap 0.014 (18) | branch gap 0.038 (18) | representable 22 | Galerkin on this trunk: rho 0.017
+   energy   seed 2 (64 s): learned 18 | rho 0.046 | peak 0.095 at  5 | repr gap 0.007 (12) | branch gap 0.095 (5) | representable 24 | Galerkin on this trunk: rho 0.003
+   energy   medians over 3 seeds: learned 18, rho 0.046, peak 0.041
+   residual seed 0 (64 s): learned 22 | rho 0.058 | peak 0.221 at 10 | repr gap 0.006 (16) | branch gap 0.221 (10) | representable 28 | Galerkin on this trunk: rho 0.003
+   residual seed 1 (63 s): learned 25 | rho 0.053 | peak 0.144 at  8 | repr gap 0.005 (16) | branch gap 0.144 (8) | representable 25 | Galerkin on this trunk: rho 0.002
+   residual seed 2 (63 s): learned 23 | rho 0.040 | peak 0.131 at 10 | repr gap 0.004 (19) | branch gap 0.131 (10) | representable 25 | Galerkin on this trunk: rho 0.005
+   residual medians over 3 seeds: learned 23, rho 0.053, peak 0.144
+exp33 deeponet, relu trunk: minibatch 32, 100000 steps
+   error    seed 0 (90 s): learned 16 | rho 0.094 | peak 0.087 at  7 | repr gap 0.085 (9) | branch gap 0.022 (7) | representable 16 | Galerkin on this trunk: rho 0.100
+   error    seed 1 (89 s): learned 14 | rho 0.108 | peak 0.108 at 14 | repr gap 0.105 (14) | branch gap 0.027 (12) | representable 14 | Galerkin on this trunk: rho 0.115
+   error    seed 2 (87 s): learned 14 | rho 0.111 | peak 0.144 at  9 | repr gap 0.122 (11) | branch gap 0.079 (9) | representable 14 | Galerkin on this trunk: rho 0.100
+   error    medians over 3 seeds: learned 14, rho 0.108, peak 0.108
+   energy   seed 0 (86 s): learned 31 | rho 0.019 | peak 0.038 at  7 | repr gap 0.017 (7) | branch gap 0.033 (7) | representable 31 | Galerkin on this trunk: rho 0.001
+   energy   seed 1 (84 s): learned 31 | rho 0.027 | peak 0.048 at 10 | repr gap 0.017 (9) | branch gap 0.045 (10) | representable 31 | Galerkin on this trunk: rho 0.001
+   energy   seed 2 (83 s): learned 32 | rho 0.016 | peak 0.034 at  8 | repr gap 0.016 (7) | branch gap 0.031 (8) | representable 32 | Galerkin on this trunk: rho 0.001
+   energy   medians over 3 seeds: learned 31, rho 0.019, peak 0.038
+   residual seed 0 (91 s): learned  2 | rho 0.829 | peak 0.768 at  8 | repr gap 0.600 (7) | branch gap 0.594 (3) | representable  3 | Galerkin on this trunk: rho 0.753
+   residual seed 1 (88 s): learned  2 | rho 0.880 | peak 0.924 at  3 | repr gap 0.675 (4) | branch gap 0.853 (3) | representable  3 | Galerkin on this trunk: rho 0.826
+   residual seed 2 (87 s): learned  2 | rho 0.847 | peak 0.779 at  7 | repr gap 0.576 (6) | branch gap 0.566 (3) | representable  4 | Galerkin on this trunk: rho 0.682
+   residual medians over 3 seeds: learned 2, rho 0.847, peak 0.779
+exp33 hints: nonlinear branch, error loss, minibatch 32, 100000 steps
+   seed 0 (164 s): learned 7 | peak 0.592 at 8 | floor peak 0.132 at 15 | min gamma/floor 1.01 | representable 14 (rank 16) | observed rate 0.595 (0.595 to 0.595) | rho(U_J) 0.595 | misfit of J 0.08
+   seed 1 (162 s): learned 6 | peak 0.593 at 8 | floor peak 0.151 at 8 | min gamma/floor 1.00 | representable 13 (rank 15) | observed rate 0.595 (0.594 to 0.595) | rho(U_J) 0.595 | misfit of J 0.05
+   seed 2 (163 s): learned 4 | peak 0.752 at 6 | floor peak 0.196 at 10 | min gamma/floor 1.00 | representable 12 (rank 14) | observed rate 0.741 (0.740 to 0.754) | rho(U_J) 0.748 | misfit of J 0.03
+exp33 mionet: 8 coefficients per step, loss exact in f, 100000 steps
+   error    seed 0 (207 s) | at the 5 test coefficients: learned [14 14 14 14 14] | rho [0.153 0.107 0.135 0.108 0.112] | peak [0.111 0.096 0.128 0.089 0.109] | repr gap [0.031 0.041 0.039 0.033 0.038] | branch gap [0.111 0.094 0.128 0.088 0.108] | representable [19 19 19 19 19] | Galerkin rho [0.031 0.044 0.04  0.034 0.038]
+   error    seed 1 (209 s) | at the 5 test coefficients: learned [13 13 13 13 13] | rho [0.269 0.155 0.328 0.219 0.304] | peak [0.193 0.154 0.221 0.152 0.204] | repr gap [0.103 0.104 0.095 0.098 0.097] | branch gap [0.192 0.113 0.221 0.151 0.204] | representable [15 15 15 16 15] | Galerkin rho [0.112 0.123 0.113 0.092 0.113]
+   error    seed 2 (205 s) | at the 5 test coefficients: learned [13 13 12 13 12] | rho [0.196 0.142 0.186 0.129 0.186] | peak [0.146 0.112 0.16  0.118 0.151] | repr gap [0.06  0.066 0.063 0.057 0.063] | branch gap [0.146 0.09  0.16  0.111 0.146] | representable [16 16 16 16 16] | Galerkin rho [0.065 0.083 0.075 0.063 0.075]
+   error    medians over seeds and coefficients: learned 13 | rho 0.16 (range 0.11 to 0.33) | repr gap 0.063 | branch gap 0.128 | representable 16 | Galerkin rho 0.075
+   residual seed 0 (219 s) | at the 5 test coefficients: learned [21 22 22 21 22] | rho [0.126 0.128 0.201 0.192 0.16 ] | peak [0.139 0.169 0.278 0.199 0.218] | repr gap [0.02  0.021 0.02  0.02  0.02 ] | branch gap [0.139 0.169 0.278 0.199 0.218] | representable [25 24 24 24 24] | Galerkin rho [0.008 0.016 0.013 0.007 0.013]
+   residual seed 1 (215 s) | at the 5 test coefficients: learned [21 21 21 21 21] | rho [0.14  0.185 0.26  0.174 0.228] | peak [0.121 0.182 0.259 0.177 0.235] | repr gap [0.018 0.02  0.018 0.017 0.018] | branch gap [0.121 0.182 0.259 0.177 0.235] | representable [24 24 25 24 25] | Galerkin rho [0.008 0.013 0.011 0.008 0.011]
+   residual seed 2 (215 s) | at the 5 test coefficients: learned [20 20 20 20 20] | rho [0.159 0.142 0.227 0.169 0.164] | peak [0.181 0.213 0.339 0.18  0.286] | repr gap [0.022 0.027 0.027 0.023 0.026] | branch gap [0.181 0.213 0.339 0.18  0.286] | representable [21 20 21 21 21] | Galerkin rho [0.021 0.03  0.029 0.02  0.028]
+   residual medians over seeds and coefficients: learned 21 | rho 0.17 (range 0.13 to 0.26) | repr gap 0.020 | branch gap 0.199 | representable 24 | Galerkin rho 0.013

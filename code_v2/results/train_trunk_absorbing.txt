@@ -1,0 +1,80 @@
+  step 3000: floor 0.65358 Galerkin norm 0.8574
+  step 6000: floor 0.65097 Galerkin norm 0.77112
+  step 9000: floor 0.64968 Galerkin norm 0.75119
+  step 12000: floor 0.64906 Galerkin norm 0.74883
+  step 15000: floor 0.64874 Galerkin norm 0.75237
+  step 18000: floor 0.64853 Galerkin norm 0.75115
+  step 21000: floor 0.64835 Galerkin norm 0.75668
+  step 24000: floor 0.64817 Galerkin norm 0.75731
+  step 27000: floor 0.64806 Galerkin norm 0.76162
+absorbing seed 0 steps 30000: bound 0.64755 floor 0.64794 Galerkin norm 0.75674 rho 0.59846 [63 s]
+  step 3000: floor 0.65218 Galerkin norm 0.83716
+  step 6000: floor 0.6499 Galerkin norm 0.77123
+  step 9000: floor 0.64928 Galerkin norm 0.75975
+  step 12000: floor 0.64886 Galerkin norm 0.75524
+  step 15000: floor 0.64861 Galerkin norm 0.75732
+  step 18000: floor 0.64846 Galerkin norm 0.76031
+  step 21000: floor 0.64831 Galerkin norm 0.76153
+  step 24000: floor 0.64821 Galerkin norm 0.7552
+  step 27000: floor 0.64812 Galerkin norm 0.76007
+absorbing seed 1 steps 30000: bound 0.64755 floor 0.64806 Galerkin norm 0.75298 rho 0.59808 [63 s]
+  step 3000: floor 0.65524 Galerkin norm 0.88798
+  step 6000: floor 0.64994 Galerkin norm 0.7911
+  step 9000: floor 0.64923 Galerkin norm 0.75223
+  step 12000: floor 0.64882 Galerkin norm 0.74969
+  step 15000: floor 0.64858 Galerkin norm 0.76085
+  step 18000: floor 0.64846 Galerkin norm 0.74471
+  step 21000: floor 0.64838 Galerkin norm 0.7608
+  step 24000: floor 0.6483 Galerkin norm 0.75956
+  step 27000: floor 0.64824 Galerkin norm 0.75548
+absorbing seed 2 steps 30000: bound 0.64755 floor 0.64818 Galerkin norm 0.77262 rho 0.59945 [63 s]
+  step 3000: floor 0.65453 Galerkin norm 0.93944
+  step 6000: floor 0.65149 Galerkin norm 0.79128
+  step 9000: floor 0.65011 Galerkin norm 0.7741
+  step 12000: floor 0.64963 Galerkin norm 0.76734
+  step 15000: floor 0.64937 Galerkin norm 0.77517
+  step 18000: floor 0.64916 Galerkin norm 0.77564
+  step 21000: floor 0.64898 Galerkin norm 0.76812
+  step 24000: floor 0.64883 Galerkin norm 0.75795
+  step 27000: floor 0.64866 Galerkin norm 0.77237
+absorbing seed 3 steps 30000: bound 0.64755 floor 0.64855 Galerkin norm 0.76737 rho 0.59923 [63 s]
+  step 3000: floor 0.65047 Galerkin norm 0.83415
+  step 6000: floor 0.64914 Galerkin norm 0.76131
+  step 9000: floor 0.64855 Galerkin norm 0.75463
+  step 12000: floor 0.64831 Galerkin norm 0.75884
+  step 15000: floor 0.64817 Galerkin norm 0.76366
+  step 18000: floor 0.64807 Galerkin norm 0.75391
+  step 21000: floor 0.648 Galerkin norm 0.76356
+  step 24000: floor 0.64795 Galerkin norm 0.75558
+  step 27000: floor 0.6479 Galerkin norm 0.76142
+absorbing seed 4 steps 30000: bound 0.64755 floor 0.64787 Galerkin norm 0.75175 rho 0.59903 [35 s]
+  step 3000: floor 0.65272 Galerkin norm 0.88583
+  step 6000: floor 0.65011 Galerkin norm 0.82185
+  step 9000: floor 0.64916 Galerkin norm 1.1668
+  step 12000: floor 0.64879 Galerkin norm 0.94351
+  step 15000: floor 0.64859 Galerkin norm 0.83743
+  step 18000: floor 0.64847 Galerkin norm 0.78632
+  step 21000: floor 0.64834 Galerkin norm 0.78179
+  step 24000: floor 0.64826 Galerkin norm 0.77713
+  step 27000: floor 0.64817 Galerkin norm 0.77425
+absorbing seed 5 steps 30000: bound 0.64755 floor 0.64811 Galerkin norm 0.76544 rho 0.59699 [34 s]
+  step 3000: floor 0.65157 Galerkin norm 0.85127
+  step 6000: floor 0.64891 Galerkin norm 0.79418
+  step 9000: floor 0.64831 Galerkin norm 0.77186
+  step 12000: floor 0.64809 Galerkin norm 0.75563
+  step 15000: floor 0.64798 Galerkin norm 0.76837
+  step 18000: floor 0.64792 Galerkin norm 0.76844
+  step 21000: floor 0.64787 Galerkin norm 0.758
+  step 24000: floor 0.64783 Galerkin norm 0.75831
+  step 27000: floor 0.6478 Galerkin norm 0.75756
+absorbing seed 6 steps 30000: bound 0.64755 floor 0.64777 Galerkin norm 0.76143 rho 0.59693 [34 s]
+  step 3000: floor 0.65141 Galerkin norm 0.86592
+  step 6000: floor 0.65025 Galerkin norm 0.77669
+  step 9000: floor 0.64943 Galerkin norm 0.77533
+  step 12000: floor 0.64863 Galerkin norm 0.76821
+  step 15000: floor 0.64833 Galerkin norm 0.76559
+  step 18000: floor 0.64813 Galerkin norm 0.78696
+  step 21000: floor 0.64799 Galerkin norm 0.77225
+  step 24000: floor 0.64787 Galerkin norm 0.75732
+  step 27000: floor 0.64779 Galerkin norm 0.75822
+absorbing seed 7 steps 30000: bound 0.64755 floor 0.64773 Galerkin norm 0.7691 rho 0.59972 [35 s]

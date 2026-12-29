@@ -1,0 +1,121 @@
+=== rows run in the assistant's session on 26 November 2026 (minibatch 128, constant step); the other rows are to be run on the Mac
+=== python exp26.py helm16 somm16 poisson1d      and      SEEDS=1 python exp26.py helm32
+helm16: D1 kappa=16, 63 unknowns, 5 amplified modes (sigma >= 1: 5) | p = 16 | minibatch 128, 100000 steps
+   seed 0 (102 s): bound 0.1015 | floor 0.102, Galerkin norm 0.1022, rho 0.102 | L 2.115e-03 (min 2.092e-03) | amplified modes met 5 of 5 | rank 16
+   seed 1 (106 s): bound 0.1015 | floor 0.1018, Galerkin norm 0.1026, rho 0.1017 | L 2.104e-03 (min 2.092e-03) | amplified modes met 5 of 5 | rank 16
+   table: bound 0.101 | norm of one cycle 0.102 to 0.103 (0.7% to 1.1% above the bound)
+somm16: R1 kappa=16, 64 unknowns, 5 amplified modes (sigma >= 1: 5) | p = 16 | minibatch 128, 100000 steps
+   seed 0 (151 s): bound 0.1182 | floor 0.1186, Galerkin norm 0.1218, rho 0.1173 | L 2.742e-03 (min 2.712e-03) | amplified modes met 5 of 5 | rank 16
+   seed 1 (155 s): bound 0.1182 | floor 0.1185, Galerkin norm 0.1208, rho 0.1175 | L 2.743e-03 (min 2.712e-03) | amplified modes met 5 of 5 | rank 16
+   table: bound 0.118 | norm of one cycle 0.121 to 0.122 (2.2% to 3.0% above the bound)
+poisson1d: P1 kappa=0, 63 unknowns, 0 amplified modes (sigma >= 1: 0) | p = 32 | minibatch 128, 100000 steps
+   seed 0 (120 s): bound 1.653e-05 | floor 0.0001762, Galerkin norm 0.0005324, rho 2.121e-05 | L 1.725e-08 (min 1.613e-10) | amplified modes met 0 of 0 | rank 32
+      -> N = 127: bound 0.09837 | floor 0.1082, Galerkin norm 0.1096, rho 0.108 | L 3.313e-03 (min 2.559e-03) | amplified modes met 0 of 0 | rank 32
+      -> N = 255: bound 0.5745 | floor 0.5847, Galerkin norm 0.586, rho 0.5856 | L 1.444e-01 (min 1.413e-01) | amplified modes met 0 of 0 | rank 32
+      -> N = 511: bound 0.8719 | floor 0.8754, Galerkin norm 0.8759, rho 0.8759 | L 4.668e-01 (min 4.657e-01) | amplified modes met 0 of 0 | rank 32
+   seed 1 (119 s): bound 1.653e-05 | floor 0.0002442, Galerkin norm 0.001387, rho 1.869e-05 | L 5.612e-08 (min 1.613e-10) | amplified modes met 0 of 0 | rank 32
+      -> N = 127: bound 0.09837 | floor 0.1043, Galerkin norm 0.1054, rho 0.1041 | L 3.027e-03 (min 2.559e-03) | amplified modes met 0 of 0 | rank 32
+      -> N = 255: bound 0.5745 | floor 0.5806, Galerkin norm 0.5814, rho 0.5812 | L 1.432e-01 (min 1.413e-01) | amplified modes met 0 of 0 | rank 32
+      -> N = 511: bound 0.8719 | floor 0.874, Galerkin norm 0.8743, rho 0.8743 | L 4.664e-01 (min 4.657e-01) | amplified modes met 0 of 0 | rank 32
+   table: bound 1.65e-05 | norm of one cycle 0.000532 to 0.00139 (3120.8% to 8287.5% above the bound)
+helm32: D1 kappa=32, 127 unknowns, 10 amplified modes (sigma >= 1: 10) | p = 32 | minibatch 128, 100000 steps
+   seed 0 (175 s): bound 0.1184 | floor 0.1187, Galerkin norm 0.1195, rho 0.1186 | L 2.432e-03 (min 2.410e-03) | amplified modes met 10 of 10 | rank 32
+   table: bound 0.118 | norm of one cycle 0.12 to 0.12 (1.0% to 1.0% above the bound)
+
+=== rows run on Jan Willem's Mac, 26 November 2026: python3 exp26.py helm32 helm64 helm64p32 somm32 poisson2d helm2d abs2d abs2dp64
+helm32: D1 kappa=32, 127 unknowns, 10 amplified modes (sigma >= 1: 10) | p = 32 | minibatch 128, 100000 steps
+   seed 0 (139 s): bound 0.1184 | floor 0.1186, Galerkin norm 0.119, rho 0.1186 | L 2.431e-03 (min 2.410e-03) | amplified modes met 10 of 10 | rank 32
+   seed 1 (137 s): bound 0.1184 | floor 0.1187, Galerkin norm 0.122, rho 0.1185 | L 2.428e-03 (min 2.410e-03) | amplified modes met 10 of 10 | rank 32
+   table: bound 0.118 | norm of one cycle 0.119 to 0.122 (0.5% to 3.0% above the bound)
+helm64: D1 kappa=64, 255 unknowns, 20 amplified modes (sigma >= 1: 20) | p = 64 | minibatch 128, 50000 steps
+   seed 0 (156 s): bound 0.1276 | floor 0.1283, Galerkin norm 0.1356, rho 0.1282 | L 2.619e-03 (min 2.577e-03) | amplified modes met 20 of 20 | rank 64
+   seed 1 (157 s): bound 0.1276 | floor 0.1282, Galerkin norm 0.1296, rho 0.1283 | L 2.618e-03 (min 2.577e-03) | amplified modes met 20 of 20 | rank 64
+   table: bound 0.128 | norm of one cycle 0.13 to 0.136 (1.6% to 6.3% above the bound)
+helm64p32: D1 kappa=64, 255 unknowns, 20 amplified modes (sigma >= 1: 20) | p = 32 | minibatch 128, 50000 steps
+   seed 0 (114 s): bound 0.7064 | floor 0.7084, Galerkin norm 0.8539, rho 0.7095 | L 1.395e-01 (min 1.392e-01) | amplified modes met 20 of 20 | rank 32
+   seed 1 (114 s): bound 0.7064 | floor 0.7103, Galerkin norm 0.8297, rho 0.7114 | L 1.395e-01 (min 1.392e-01) | amplified modes met 20 of 20 | rank 32
+   table: bound 0.706 | norm of one cycle 0.83 to 0.854 (17.5% to 20.9% above the bound)
+somm32: R1 kappa=32, 128 unknowns, 10 amplified modes (sigma >= 1: 10) | p = 32 | minibatch 128, 100000 steps
+   seed 0 (248 s): bound 0.1275 | floor 0.1279, Galerkin norm 0.1322, rho 0.1271 | L 2.782e-03 (min 2.741e-03) | amplified modes met 10 of 10 | rank 32
+   seed 1 (249 s): bound 0.1275 | floor 0.128, Galerkin norm 0.1444, rho 0.1266 | L 2.788e-03 (min 2.741e-03) | amplified modes met 10 of 10 | rank 32
+   table: bound 0.128 | norm of one cycle 0.132 to 0.144 (3.7% to 13.2% above the bound)
+poisson2d: P2 kappa=0, 961 unknowns, 0 amplified modes (sigma >= 1: 0) | p = 32 | minibatch 128, 50000 steps
+   seed 0 (380 s): bound 0.3707 | floor 0.3711, Galerkin norm 0.3713, rho 0.3712 | L 1.630e-01 (min 1.626e-01) | amplified modes met 0 of 0 | rank 32
+      -> N = 63: bound 0.7845 | floor 0.7847, Galerkin norm 0.7848, rho 0.7847 | L 6.489e-01 (min 6.488e-01) | amplified modes met 0 of 0 | rank 32
+   seed 1 (378 s): bound 0.3707 | floor 0.371, Galerkin norm 0.3712, rho 0.3711 | L 1.630e-01 (min 1.626e-01) | amplified modes met 0 of 0 | rank 32
+      -> N = 63: bound 0.7845 | floor 0.7846, Galerkin norm 0.7847, rho 0.7847 | L 6.489e-01 (min 6.488e-01) | amplified modes met 0 of 0 | rank 32
+   table: bound 0.371 | norm of one cycle 0.371 to 0.371 (0.1% to 0.2% above the bound)
+helm2d: D2 kappa=12, 961 unknowns, 8 amplified modes (sigma >= 1: 8) | p = 32 | minibatch 128, 50000 steps
+   seed 0 (377 s): bound 0.4905 | floor 0.4909, Galerkin norm 0.4927, rho 0.491 | L 1.607e-01 (min 1.603e-01) | amplified modes met 8 of 8 | rank 32
+   seed 1 (380 s): bound 0.4905 | floor 0.4908, Galerkin norm 0.4957, rho 0.4912 | L 1.607e-01 (min 1.603e-01) | amplified modes met 8 of 8 | rank 32
+   table: bound 0.49 | norm of one cycle 0.493 to 0.496 (0.4% to 1.1% above the bound)
+abs2d: R2 kappa=12, 1024 unknowns, 10 amplified modes (sigma >= 1: 15) | p = 32 | minibatch 128, 30000 steps
+   seed 0 (530 s): bound 0.6476 | floor 0.649, Galerkin norm 0.8048, rho 0.5957 | L 2.154e-01 (min 2.130e-01) | amplified modes met 10 of 10 | rank 32
+   seed 1 (531 s): bound 0.6476 | floor 0.6493, Galerkin norm 0.8116, rho 0.6099 | L 2.153e-01 (min 2.130e-01) | amplified modes met 10 of 10 | rank 32
+   table: bound 0.648 | norm of one cycle 0.805 to 0.812 (24.3% to 25.3% above the bound)
+abs2dp64: R2 kappa=12, 1024 unknowns, 10 amplified modes (sigma >= 1: 15) | p = 64 | minibatch 128, 30000 steps
+   seed 0 (674 s): bound 0.2816 | floor 0.2828, Galerkin norm 0.2992, rho 0.2594 | L 4.239e-02 (min 4.028e-02) | amplified modes met 10 of 10 | rank 64
+   seed 1 (731 s): bound 0.2816 | floor 0.2823, Galerkin norm 0.2985, rho 0.2608 | L 4.232e-02 (min 4.028e-02) | amplified modes met 10 of 10 | rank 64
+   table: bound 0.282 | norm of one cycle 0.298 to 0.299 (6.0% to 6.3% above the bound)
+
+=== 27 November 2026, session: helm64p32 with the EXACT objective, matrix-free (EXACT=2) and dense (EXACT=1), one seed
+helm64p32: D1 kappa=64, 255 unknowns, 20 amplified modes (sigma >= 1: 20) | p = 32 | EXACT objective, matrix-free, 50000 steps
+   seed 0 (138 s): bound 0.7064 | floor 0.7064, Galerkin norm 0.7064, rho 0.7064 | L 1.392e-01 (min 1.392e-01) | amplified modes met 20 of 20 | rank 32
+   table: bound 0.706 | norm of one cycle 0.706 to 0.706 (0.0% to 0.0% above the bound)
+helm64p32: D1 kappa=64, 255 unknowns, 20 amplified modes (sigma >= 1: 20) | p = 32 | EXACT objective, 50000 steps
+   seed 0 (111 s): bound 0.7064 | floor 0.7064, Galerkin norm 0.7064, rho 0.7064 | L 1.392e-01 (min 1.392e-01) | amplified modes met 20 of 20 | rank 32
+   table: bound 0.706 | norm of one cycle 0.706 to 0.706 (0.0% to 0.0% above the bound)
+
+=== 27 November 2026, session: all rows with the EXACT objective, matrix-free (EXACT=2), two seeds
+helm16: D1 kappa=16, 63 unknowns, 5 amplified modes (sigma >= 1: 5) | p = 16 | EXACT objective, matrix-free, 100000 steps
+   seed 0 (105 s): bound 0.1015 | floor 0.1015, Galerkin norm 0.1015, rho 0.1015 | L 2.092e-03 (min 2.092e-03) | amplified modes met 5 of 5 | rank 16
+   seed 1 (103 s): bound 0.1015 | floor 0.1015, Galerkin norm 0.1015, rho 0.1015 | L 2.092e-03 (min 2.092e-03) | amplified modes met 5 of 5 | rank 16
+   table: bound 0.101 | norm of one cycle 0.101 to 0.101 (0.0% to 0.0% above the bound)
+helm32: D1 kappa=32, 127 unknowns, 10 amplified modes (sigma >= 1: 10) | p = 32 | EXACT objective, matrix-free, 100000 steps
+   seed 0 (168 s): bound 0.1184 | floor 0.1184, Galerkin norm 0.1184, rho 0.1184 | L 2.410e-03 (min 2.410e-03) | amplified modes met 10 of 10 | rank 32
+   seed 1 (163 s): bound 0.1184 | floor 0.1184, Galerkin norm 0.1184, rho 0.1184 | L 2.410e-03 (min 2.410e-03) | amplified modes met 10 of 10 | rank 32
+   table: bound 0.118 | norm of one cycle 0.118 to 0.118 (0.0% to 0.0% above the bound)
+helm64: D1 kappa=64, 255 unknowns, 20 amplified modes (sigma >= 1: 20) | p = 64 | EXACT objective, matrix-free, 50000 steps
+   seed 0 (198 s): bound 0.1276 | floor 0.1276, Galerkin norm 0.1276, rho 0.1276 | L 2.578e-03 (min 2.577e-03) | amplified modes met 20 of 20 | rank 64
+   seed 1 (198 s): bound 0.1276 | floor 0.1276, Galerkin norm 0.1276, rho 0.1276 | L 2.579e-03 (min 2.577e-03) | amplified modes met 20 of 20 | rank 64
+   table: bound 0.128 | norm of one cycle 0.128 to 0.128 (0.0% to 0.0% above the bound)
+helm64p32: D1 kappa=64, 255 unknowns, 20 amplified modes (sigma >= 1: 20) | p = 32 | EXACT objective, matrix-free, 50000 steps
+   seed 0 (132 s): bound 0.7064 | floor 0.7064, Galerkin norm 0.7064, rho 0.7064 | L 1.392e-01 (min 1.392e-01) | amplified modes met 20 of 20 | rank 32
+   seed 1 (136 s): bound 0.7064 | floor 0.7064, Galerkin norm 0.7064, rho 0.7064 | L 1.392e-01 (min 1.392e-01) | amplified modes met 20 of 20 | rank 32
+   table: bound 0.706 | norm of one cycle 0.706 to 0.706 (0.0% to 0.0% above the bound)
+somm16: R1 kappa=16, 64 unknowns, 5 amplified modes (sigma >= 1: 5) | p = 16 | EXACT objective, matrix-free, 100000 steps
+   seed 0 (124 s): bound 0.1182 | floor 0.1182, Galerkin norm 0.1205, rho 0.1176 | L 2.712e-03 (min 2.712e-03) | amplified modes met 5 of 5 | rank 16
+   seed 1 (115 s): bound 0.1182 | floor 0.1182, Galerkin norm 0.1206, rho 0.1176 | L 2.712e-03 (min 2.712e-03) | amplified modes met 5 of 5 | rank 16
+   table: bound 0.118 | norm of one cycle 0.121 to 0.121 (1.9% to 2.0% above the bound)
+somm32: R1 kappa=32, 128 unknowns, 10 amplified modes (sigma >= 1: 10) | p = 32 | EXACT objective, matrix-free, 100000 steps
+   seed 0 (234 s): bound 0.1275 | floor 0.1275, Galerkin norm 0.1304, rho 0.127 | L 2.742e-03 (min 2.741e-03) | amplified modes met 10 of 10 | rank 32
+   seed 1 (238 s): bound 0.1275 | floor 0.1275, Galerkin norm 0.1308, rho 0.127 | L 2.743e-03 (min 2.741e-03) | amplified modes met 10 of 10 | rank 32
+   table: bound 0.128 | norm of one cycle 0.13 to 0.131 (2.3% to 2.6% above the bound)
+poisson1d: P1 kappa=0, 63 unknowns, 0 amplified modes (sigma >= 1: 0) | p = 32 | EXACT objective, matrix-free, 100000 steps
+   seed 0 (121 s): bound 1.653e-05 | floor 0.0002367, Galerkin norm 0.001568, rho 3.665e-05 | L 6.021e-08 (min 1.613e-10) | amplified modes met 0 of 0 | rank 32
+      -> N = 127: bound 0.09837 | floor 0.1239, Galerkin norm 0.125, rho 0.1238 | L 3.675e-03 (min 2.559e-03) | amplified modes met 0 of 0 | rank 32
+      -> N = 255: bound 0.5745 | floor 0.6038, Galerkin norm 0.6049, rho 0.6046 | L 1.461e-01 (min 1.413e-01) | amplified modes met 0 of 0 | rank 32
+      -> N = 511: bound 0.8719 | floor 0.8824, Galerkin norm 0.8828, rho 0.8828 | L 4.673e-01 (min 4.657e-01) | amplified modes met 0 of 0 | rank 32
+   seed 1 (117 s): bound 1.653e-05 | floor 0.0002087, Galerkin norm 0.0005826, rho 3.097e-05 | L 1.985e-08 (min 1.613e-10) | amplified modes met 0 of 0 | rank 32
+      -> N = 127: bound 0.09837 | floor 0.118, Galerkin norm 0.1196, rho 0.1179 | L 3.489e-03 (min 2.559e-03) | amplified modes met 0 of 0 | rank 32
+      -> N = 255: bound 0.5745 | floor 0.5964, Galerkin norm 0.5979, rho 0.5975 | L 1.455e-01 (min 1.413e-01) | amplified modes met 0 of 0 | rank 32
+      -> N = 511: bound 0.8719 | floor 0.8797, Galerkin norm 0.8802, rho 0.8802 | L 4.672e-01 (min 4.657e-01) | amplified modes met 0 of 0 | rank 32
+   table: bound 1.65e-05 | norm of one cycle 0.000583 to 0.00157 (3424.3% to 9383.6% above the bound)
+helm2d: D2 kappa=12, 961 unknowns, 8 amplified modes (sigma >= 1: 8) | p = 32 | EXACT objective, matrix-free, 50000 steps
+   seed 0 (418 s): bound 0.4905 | floor 0.4905, Galerkin norm 0.4905, rho 0.4905 | L 1.604e-01 (min 1.603e-01) | amplified modes met 8 of 8 | rank 32
+   seed 1 (400 s): bound 0.4905 | floor 0.4905, Galerkin norm 0.4905, rho 0.4905 | L 1.604e-01 (min 1.603e-01) | amplified modes met 8 of 8 | rank 32
+   table: bound 0.49 | norm of one cycle 0.49 to 0.491 (0.0% to 0.0% above the bound)
+abs2d: R2 kappa=12, 1024 unknowns, 10 amplified modes (sigma >= 1: 15) | p = 32 | EXACT objective, matrix-free, 30000 steps
+   seed 0 (449 s): bound 0.6476 | floor 0.648, Galerkin norm 0.771, rho 0.5943 | L 2.134e-01 (min 2.130e-01) | amplified modes met 10 of 10 | rank 32
+   seed 1 (435 s): bound 0.6476 | floor 0.6479, Galerkin norm 0.7684, rho 0.5955 | L 2.135e-01 (min 2.130e-01) | amplified modes met 10 of 10 | rank 32
+   table: bound 0.648 | norm of one cycle 0.768 to 0.771 (18.7% to 19.1% above the bound)
+abs2dp64: R2 kappa=12, 1024 unknowns, 10 amplified modes (sigma >= 1: 15) | p = 64 | EXACT objective, matrix-free, 30000 steps
+   seed 0 (963 s): bound 0.2816 | floor 0.2825, Galerkin norm 0.291, rho 0.2585 | L 4.116e-02 (min 4.028e-02) | amplified modes met 10 of 10 | rank 64
+   seed 1 (966 s): bound 0.2816 | floor 0.282, Galerkin norm 0.2893, rho 0.2589 | L 4.122e-02 (min 4.028e-02) | amplified modes met 10 of 10 | rank 64
+   table: bound 0.282 | norm of one cycle 0.289 to 0.291 (2.7% to 3.3% above the bound)
+poisson2d: P2 kappa=0, 961 unknowns, 0 amplified modes (sigma >= 1: 0) | p = 32 | EXACT objective, matrix-free, 50000 steps
+   seed 0 (417 s): bound 0.3707 | floor 0.3707, Galerkin norm 0.3707, rho 0.3707 | L 1.626e-01 (min 1.626e-01) | amplified modes met 0 of 0 | rank 32
+      -> N = 63: bound 0.7845 | floor 0.7845, Galerkin norm 0.7845, rho 0.7845 | L 6.488e-01 (min 6.488e-01) | amplified modes met 0 of 0 | rank 32
+   seed 1 (406 s): bound 0.3707 | floor 0.3707, Galerkin norm 0.3707, rho 0.3707 | L 1.626e-01 (min 1.626e-01) | amplified modes met 0 of 0 | rank 32
+      -> N = 63: bound 0.7845 | floor 0.7845, Galerkin norm 0.7845, rho 0.7845 | L 6.488e-01 (min 6.488e-01) | amplified modes met 0 of 0 | rank 32
+   table: bound 0.371 | norm of one cycle 0.371 to 0.371 (0.0% to 0.0% above the bound)

@@ -1,0 +1,18 @@
+const_32_p10_0, 100000 steps: bound 0.9663-0.9663; floor/bound median 1.0000 max 1.0000; norm/bound 1.0000 1.0000; rho/bound max 1.0000; norm<1 at 1 of 1
+const_32_p32_0, 100000 steps: bound 0.1184-0.1184; floor/bound median 1.0000 max 1.0000; norm/bound 1.0000 1.0000; rho/bound max 1.0000; norm<1 at 1 of 1
+layered2.25_input_p32_0: stopped after step 32997
+layered9_input_p32_0: stopped after step 33878
+const_32_p8_0, 100000 steps: bound 1.049-1.049; floor/bound median 1.0000 max 1.0000; norm/bound 1.0000 1.0000; rho/bound max 1.0000; norm<1 at 0 of 1
+layered9_input_p32_0: stopped after step 67086
+layered2.25_input_p32_0: stopped after step 66240
+layered9_24_p32_0, 100000 steps: bound 0.1238-0.2582; floor/bound median 1.0825 max 1.5151; norm/bound 1.2950 67.9942; rho/bound max 4.6088; norm<1 at 71 of 81
+layered2.25_24_p32_0, 100000 steps: bound 0.106-0.1335; floor/bound median 1.0020 max 1.0117; norm/bound 1.0069 4.1276; rho/bound max 1.0112; norm<1 at 81 of 81
+layered9_input_p32_0, 100000 steps: bound 0.1238-0.2582; floor/bound median 1.0003 max 1.0022; norm/bound 1.0030 10.4738; rho/bound max 1.3020; norm<1 at 79 of 81
+layered2.25_input_p32_0, 100000 steps: bound 0.106-0.1335; floor/bound median 1.0000 max 1.0000; norm/bound 1.0000 1.0819; rho/bound max 1.0000; norm<1 at 81 of 81
+deeponet error loss kappa=32 p=32 seed 0: rho 0.8858 norm 5.3328 amplified 10, met 10; numerical rank of the trunk 21
+const_64_p64_0, 50000 steps: bound 0.1276-0.1276; floor/bound median 1.0000 max 1.0000; norm/bound 1.0001 1.0001; rho/bound max 1.0000; norm<1 at 1 of 1
+deeponet 64: stopped after 61351
+layered9_input_p32_1: stopped after step 33694
+deeponet error loss kappa=64 p=64 seed 0: rho 1.2142 norm 2.9490 amplified 20, met 4; numerical rank of the trunk 11
+layered9_input_p32_1: stopped after step 68710
+layered9_input_p32_1, 100000 steps: bound 0.1238-0.2582; floor/bound median 1.0001 max 1.0006; norm/bound 1.0019 4.4095; rho/bound max 1.0208; norm<1 at 81 of 81

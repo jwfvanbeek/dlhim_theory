@@ -1,0 +1,4 @@
+smooth {'smoothing only': '43.0 / 44.0', 'every 2nd': '6.3 / 8.0', 'every 4th': '9.0 / 12.0', 'shifted Laplacian': '18.0 / 23.0', 'best trunk': '5.3 / 6.0'} stand-alone {2: 73, 4: 52}
+layered 2.25 {'smoothing only': '43.0 / 44.0', 'every 2nd': '7.0 / 9.0', 'every 4th': '11.0 / 14.0', 'shifted Laplacian': '21.3 / 26.0', 'best trunk': '5.7 / 6.0'} stand-alone {2: 68, 4: 30}
+layered 9 {'smoothing only': '44.7 / 47.0', 'every 2nd': '11.0 / 15.3', 'every 4th': '17.0 / 21.7', 'shifted Laplacian': '28.7 / 37.0', 'best trunk': '6.0 / 7.0'} stand-alone {2: 18, 4: 0}
+Sommerfeld {'smoothing only': '44.0 / 44.0', 'every 2nd': '6.0 / 7.0', 'every 4th': '9.0 / 11.0', 'shifted Laplacian': '19.0 / 22.0', 'best trunk': '6.0 / 6.0'} stand-alone {2: 81, 4: 81}

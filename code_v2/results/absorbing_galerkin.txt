@@ -1,0 +1,28 @@
+singular vectors, p=32: bound 0.6476 floor 0.6476
+    symmetric rows           transpose            norm 0.7694 rho 0.5936 cond(A_c) 7
+    symmetric rows           conjugate transpose  norm 1.1666 rho 0.5855 cond(A_c) 7
+    finite-difference rows   transpose            norm 0.8469 rho 0.6048 cond(A_c) 8
+    finite-difference rows   conjugate transpose  norm 1.3044 rho 0.5935 cond(A_c) 8
+    rows scaled by w^-1/2    transpose            norm 0.7908 rho 0.5985 cond(A_c) 7
+    rows scaled by w^-1/2    conjugate transpose  norm 1.2130 rho 0.5890 cond(A_c) 8
+singular vectors, p=64: bound 0.2816 floor 0.2816
+    symmetric rows           transpose            norm 0.2912 rho 0.2598 cond(A_c) 15
+    symmetric rows           conjugate transpose  norm 0.5058 rho 0.2571 cond(A_c) 15
+    finite-difference rows   transpose            norm 0.3462 rho 0.2722 cond(A_c) 17
+    finite-difference rows   conjugate transpose  norm 0.5698 rho 0.2686 cond(A_c) 17
+    rows scaled by w^-1/2    transpose            norm 0.3025 rho 0.2653 cond(A_c) 16
+    rows scaled by w^-1/2    conjugate transpose  norm 0.5264 rho 0.2630 cond(A_c) 16
+trained, seed 0, p=32: bound 0.6476 floor 0.6479
+    symmetric rows           transpose            norm 0.7567 rho 0.5985 cond(A_c) 7
+    symmetric rows           conjugate transpose  norm 1.2051 rho 0.5912 cond(A_c) 7
+    finite-difference rows   transpose            norm 0.8830 rho 0.6091 cond(A_c) 9
+    finite-difference rows   conjugate transpose  norm 1.3881 rho 0.6014 cond(A_c) 11
+    rows scaled by w^-1/2    transpose            norm 0.7915 rho 0.6027 cond(A_c) 8
+    rows scaled by w^-1/2    conjugate transpose  norm 1.2606 rho 0.5955 cond(A_c) 8
+trained, seed 1, p=32: bound 0.6476 floor 0.6481
+    symmetric rows           transpose            norm 0.7530 rho 0.5981 cond(A_c) 7
+    symmetric rows           conjugate transpose  norm 1.1812 rho 0.5905 cond(A_c) 7
+    finite-difference rows   transpose            norm 0.8596 rho 0.6088 cond(A_c) 9
+    finite-difference rows   conjugate transpose  norm 1.3644 rho 0.6009 cond(A_c) 10
+    rows scaled by w^-1/2    transpose            norm 0.7812 rho 0.6028 cond(A_c) 8
+    rows scaled by w^-1/2    conjugate transpose  norm 1.2416 rho 0.5951 cond(A_c) 8

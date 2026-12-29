@@ -1,0 +1,418 @@
+=== run in the assistant's session, 26 November 2026: SEEDS=1 python exp27.py H1 smooth single   (the other runs are for the Mac)
+exp27 H1 smooth single: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (220 s) | table: floor/bound median 1.003 max 1.01 | Galerkin norm/bound median 1.009 max 4.78 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.112, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 19.2: Galerkin 0.502, floor 0.106, bound 0.105, oracle 0.105, resonance 2.8e-05; kappa 16.0: Galerkin 0.463, floor 0.104, bound 0.103, oracle 0.103, resonance 2.7e-05; kappa 22.4: Galerkin 0.338, floor 0.108, bound 0.108, oracle 0.108, resonance 4.4e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.003, max 1.01 | largest ||U^k|| inside: k=1: 0.502, k=2: 0.0403, k=3: 0.00384, k=4: 0.000426, k=5: 4.97e-05
+     kappa 19.2: ||U^k||, k=1..5: 0.502 0.0403 0.00384 0.000381 3.85e-05 | rho 0.105
+     kappa 16.0: ||U^k||, k=1..5: 0.463 0.0325 0.00261 0.000225 2.03e-05 | rho 0.103
+     kappa 22.4: ||U^k||, k=1..5: 0.338 0.0234 0.00203 0.000192 1.92e-05 | rho 0.108
+     outside: kappa 13: Galerkin 0.112 (bound 0.101); kappa 14: Galerkin 0.103 (bound 0.102); kappa 15: Galerkin 0.103 (bound 0.102); kappa 33: Galerkin 0.121 (bound 0.120); kappa 34: Galerkin 0.123 (bound 0.121); kappa 35: Galerkin 0.563 (bound 0.123)
+
+=== all nine cases, run on Jan Willem's Mac on 26 November 2026 with run_exp27.sh (two seeds, 1e5 steps, minibatch 128)
+exp27 H1 smooth single: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (158 s) | table: floor/bound median 1.003 max 1.01 | Galerkin norm/bound median 1.007 max 3.41 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.111, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 19.2: Galerkin 0.358, floor 0.105, bound 0.105, oracle 0.105, resonance 2.8e-05; kappa 31.8: Galerkin 0.350, floor 0.119, bound 0.118, oracle 0.118, resonance 8.2e-05; kappa 22.4: Galerkin 0.318, floor 0.108, bound 0.108, oracle 0.108, resonance 4.4e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.003, max 1.02 | largest ||U^k|| inside: k=1: 0.358, k=2: 0.0401, k=3: 0.00468, k=4: 0.000553, k=5: 6.58e-05
+     kappa 19.2: ||U^k||, k=1..5: 0.358 0.0328 0.00318 0.000316 3.18e-05 | rho 0.105
+     kappa 31.8: ||U^k||, k=1..5: 0.35 0.0401 0.00468 0.000553 6.58e-05 | rho 0.121
+     kappa 22.4: ||U^k||, k=1..5: 0.318 0.0258 0.00229 0.000208 1.91e-05 | rho 0.108
+     outside: kappa 13: Galerkin 0.102 (bound 0.101); kappa 14: Galerkin 0.103 (bound 0.102); kappa 15: Galerkin 0.103 (bound 0.102); kappa 33: Galerkin 0.122 (bound 0.120); kappa 34: Galerkin 0.124 (bound 0.121); kappa 35: Galerkin 0.769 (bound 0.123)
+ seed 1 (158 s) | table: floor/bound median 1.004 max 1.01 | Galerkin norm/bound median 1.013 max 4.51 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.112, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 19.2: Galerkin 0.474, floor 0.106, bound 0.105, oracle 0.105, resonance 2.8e-05; kappa 16.0: Galerkin 0.365, floor 0.104, bound 0.103, oracle 0.103, resonance 2.7e-05; kappa 31.8: Galerkin 0.413, floor 0.118, bound 0.118, oracle 0.118, resonance 8.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.004, max 1.01 | largest ||U^k|| inside: k=1: 0.474, k=2: 0.0447, k=3: 0.00494, k=4: 0.000556, k=5: 6.36e-05
+     kappa 19.2: ||U^k||, k=1..5: 0.474 0.0358 0.00337 0.000339 3.49e-05 | rho 0.105
+     kappa 16.0: ||U^k||, k=1..5: 0.365 0.0294 0.00252 0.000224 2.07e-05 | rho 0.104
+     kappa 31.8: ||U^k||, k=1..5: 0.413 0.0447 0.00494 0.000556 6.36e-05 | rho 0.12
+     outside: kappa 13: Galerkin 0.125 (bound 0.101); kappa 14: Galerkin 0.103 (bound 0.102); kappa 15: Galerkin 0.104 (bound 0.102); kappa 33: Galerkin 0.121 (bound 0.120); kappa 34: Galerkin 0.124 (bound 0.121); kappa 35: Galerkin 1.068 (bound 0.123)
+exp27 H1 smooth param: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (632 s) | table: floor/bound median 1.002 max 1.00 | Galerkin norm/bound median 1.005 max 2.57 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.111, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 16.0: Galerkin 0.264, floor 0.103, bound 0.103, oracle 0.103, resonance 2.7e-05; kappa 25.6: Galerkin 0.240, floor 0.111, bound 0.111, oracle 0.111, resonance 7.6e-05; kappa 31.8: Galerkin 0.241, floor 0.118, bound 0.118, oracle 0.118, resonance 8.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.002, max 1.01 | largest ||U^k|| inside: k=1: 0.264, k=2: 0.0244, k=3: 0.0027, k=4: 0.000313, k=5: 3.68e-05
+     kappa 16.0: ||U^k||, k=1..5: 0.264 0.0244 0.00241 0.000243 2.46e-05 | rho 0.103
+     kappa 25.6: ||U^k||, k=1..5: 0.24 0.0211 0.00203 0.000206 2.17e-05 | rho 0.111
+     kappa 31.8: ||U^k||, k=1..5: 0.241 0.0242 0.0027 0.000313 3.68e-05 | rho 0.119
+     outside: kappa 13: Galerkin 0.104 (bound 0.101); kappa 14: Galerkin 0.103 (bound 0.102); kappa 15: Galerkin 0.103 (bound 0.102); kappa 33: Galerkin 0.120 (bound 0.120); kappa 34: Galerkin 0.122 (bound 0.121); kappa 35: Galerkin 0.472 (bound 0.123)
+ seed 1 (625 s) | table: floor/bound median 1.003 max 1.01 | Galerkin norm/bound median 1.011 max 3.75 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.113, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 19.2: Galerkin 0.394, floor 0.105, bound 0.105, oracle 0.105, resonance 2.8e-05; kappa 22.4: Galerkin 0.365, floor 0.108, bound 0.108, oracle 0.108, resonance 4.4e-05; kappa 16.0: Galerkin 0.330, floor 0.103, bound 0.103, oracle 0.103, resonance 2.7e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.003, max 1.01 | largest ||U^k|| inside: k=1: 0.394, k=2: 0.029, k=3: 0.00268, k=4: 0.000284, k=5: 3.26e-05
+     kappa 19.2: ||U^k||, k=1..5: 0.394 0.029 0.00259 0.000254 2.59e-05 | rho 0.105
+     kappa 22.4: ||U^k||, k=1..5: 0.365 0.0277 0.00238 0.000227 2.29e-05 | rho 0.108
+     kappa 16.0: ||U^k||, k=1..5: 0.33 0.0281 0.00268 0.000266 2.68e-05 | rho 0.103
+     outside: kappa 13: Galerkin 0.107 (bound 0.101); kappa 14: Galerkin 0.103 (bound 0.102); kappa 15: Galerkin 0.103 (bound 0.102); kappa 33: Galerkin 0.121 (bound 0.120); kappa 34: Galerkin 0.123 (bound 0.121); kappa 35: Galerkin 0.541 (bound 0.123)
+exp27 H1 layered single: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (158 s) | table: floor/bound median 1.006 max 1.02 | Galerkin norm/bound median 1.025 max 20.18 | ||U|| < 1 at 79 of 81 (oracle: 81) | median Galerkin norm 0.121, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 22.6: Galerkin 2.307, floor 0.115, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 27.4: Galerkin 1.465, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 30.2: Galerkin 0.629, floor 0.130, bound 0.129, oracle 0.129, resonance 9.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.004, max 1.02 | largest ||U^k|| inside: k=1: 2.31, k=2: 0.0966, k=3: 0.0193, k=4: 0.00114, k=5: 0.000185
+     kappa 22.6: ||U^k||, k=1..5: 2.31 0.0966 0.0193 0.00114 0.000185 | rho 0.113
+     kappa 27.4: ||U^k||, k=1..5: 1.46 0.0555 0.0112 0.000918 0.000125 | rho 0.117
+     kappa 30.2: ||U^k||, k=1..5: 0.629 0.0457 0.00524 0.000591 6.99e-05 | rho 0.128
+     outside: kappa 13: Galerkin 0.107 (bound 0.103); kappa 14: Galerkin 0.111 (bound 0.104); kappa 15: Galerkin 0.599 (bound 0.105); kappa 33: Galerkin 0.139 (bound 0.136); kappa 34: Galerkin 0.142 (bound 0.139); kappa 35: Galerkin 1.379 (bound 0.142)
+ seed 1 (158 s) | table: floor/bound median 1.006 max 1.01 | Galerkin norm/bound median 1.020 max 13.97 | ||U|| < 1 at 79 of 81 (oracle: 81) | median Galerkin norm 0.121, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 22.6: Galerkin 1.598, floor 0.115, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 27.4: Galerkin 1.384, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 30.2: Galerkin 0.360, floor 0.130, bound 0.129, oracle 0.129, resonance 9.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.006, max 1.02 | largest ||U^k|| inside: k=1: 1.6, k=2: 0.0534, k=3: 0.0107, k=4: 0.000843, k=5: 0.000115
+     kappa 22.6: ||U^k||, k=1..5: 1.6 0.0455 0.01 0.000502 8.15e-05 | rho 0.114
+     kappa 27.4: ||U^k||, k=1..5: 1.38 0.0534 0.0107 0.000843 0.000115 | rho 0.119
+     kappa 30.2: ||U^k||, k=1..5: 0.36 0.0187 0.00234 0.0003 3.88e-05 | rho 0.13
+     outside: kappa 13: Galerkin 0.107 (bound 0.103); kappa 14: Galerkin 0.107 (bound 0.104); kappa 15: Galerkin 0.378 (bound 0.105); kappa 33: Galerkin 0.139 (bound 0.136); kappa 34: Galerkin 0.142 (bound 0.139); kappa 35: Galerkin 1.165 (bound 0.142)
+exp27 H1 layered param: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (632 s) | table: floor/bound median 1.004 max 1.01 | Galerkin norm/bound median 1.006 max 5.73 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.118, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 27.4: Galerkin 0.704, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 22.6: Galerkin 0.528, floor 0.115, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 30.2: Galerkin 0.227, floor 0.130, bound 0.129, oracle 0.129, resonance 9.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.004, max 1.01 | largest ||U^k|| inside: k=1: 0.704, k=2: 0.0493, k=3: 0.0063, k=4: 0.000715, k=5: 8.59e-05
+     kappa 27.4: ||U^k||, k=1..5: 0.704 0.0493 0.0063 0.000715 8.59e-05 | rho 0.122
+     kappa 22.6: ||U^k||, k=1..5: 0.528 0.0218 0.00282 0.000256 2.89e-05 | rho 0.115
+     kappa 30.2: ||U^k||, k=1..5: 0.227 0.0226 0.00287 0.000368 4.75e-05 | rho 0.129
+     outside: kappa 13: Galerkin 0.105 (bound 0.103); kappa 14: Galerkin 0.105 (bound 0.104); kappa 15: Galerkin 0.156 (bound 0.105); kappa 33: Galerkin 0.139 (bound 0.136); kappa 34: Galerkin 0.141 (bound 0.139); kappa 35: Galerkin 0.720 (bound 0.142)
+ seed 1 (625 s) | table: floor/bound median 1.002 max 1.00 | Galerkin norm/bound median 1.004 max 7.57 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.117, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 22.6: Galerkin 0.865, floor 0.115, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 27.4: Galerkin 0.474, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 30.2: Galerkin 0.197, floor 0.129, bound 0.129, oracle 0.129, resonance 9.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.002, max 1.00 | largest ||U^k|| inside: k=1: 0.865, k=2: 0.0309, k=3: 0.0062, k=4: 0.000447, k=5: 6.29e-05
+     kappa 22.6: ||U^k||, k=1..5: 0.865 0.0309 0.0062 0.000447 6.29e-05 | rho 0.114
+     kappa 27.4: ||U^k||, k=1..5: 0.474 0.024 0.00311 0.000339 4.13e-05 | rho 0.123
+     kappa 30.2: ||U^k||, k=1..5: 0.197 0.0192 0.00245 0.000315 4.06e-05 | rho 0.129
+     outside: kappa 13: Galerkin 0.104 (bound 0.103); kappa 14: Galerkin 0.105 (bound 0.104); kappa 15: Galerkin 0.182 (bound 0.105); kappa 33: Galerkin 0.137 (bound 0.136); kappa 34: Galerkin 0.140 (bound 0.139); kappa 35: Galerkin 0.571 (bound 0.142)
+exp27 H1 strong single: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (158 s) | table: floor/bound median 1.084 max 1.54 | Galerkin norm/bound median 1.499 max 682.03 | ||U|| < 1 at 69 of 81 (oracle: 81) | median Galerkin norm 0.242, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 164.177, floor 0.339, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 7.617, floor 0.398, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.222, floor 0.271, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 80 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.083, max 56.39 | largest ||U^k|| inside: k=1: 164, k=2: 2.22e+03, k=3: 3.02e+04, k=4: 4.09e+05, k=5: 5.56e+06
+     kappa 31.0: ||U^k||, k=1..5: 164 2.22e+03 3.02e+04 4.09e+05 5.56e+06 | rho 13.6
+     kappa 32.0: ||U^k||, k=1..5: 7.62 4.81 3.21 2.15 1.44 | rho 0.669
+     kappa 29.4: ||U^k||, k=1..5: 4.22 3.54 2.86 2.3 1.84 | rho 0.802
+     outside: kappa 13: Galerkin 0.266 (bound 0.114); kappa 14: Galerkin 0.829 (bound 0.117); kappa 15: Galerkin 0.229 (bound 0.120); kappa 33: Galerkin 1.086 (bound 0.278); kappa 34: Galerkin 2.236 (bound 0.296); kappa 35: Galerkin 1.866 (bound 0.312)
+ seed 1 (158 s) | table: floor/bound median 1.087 max 1.54 | Galerkin norm/bound median 1.546 max 233.32 | ||U|| < 1 at 68 of 81 (oracle: 81) | median Galerkin norm 0.266, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 56.165, floor 0.340, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 7.421, floor 0.398, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.851, floor 0.272, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 80 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.093, max 17.17 | largest ||U^k|| inside: k=1: 56.2, k=2: 230, k=3: 952, k=4: 3.94e+03, k=5: 1.63e+04
+     kappa 31.0: ||U^k||, k=1..5: 56.2 230 952 3.94e+03 1.63e+04 | rho 4.13
+     kappa 32.0: ||U^k||, k=1..5: 7.42 4.59 3.02 1.99 1.31 | rho 0.657
+     kappa 29.4: ||U^k||, k=1..5: 4.85 3.62 2.63 1.9 1.38 | rho 0.723
+     outside: kappa 13: Galerkin 0.255 (bound 0.114); kappa 14: Galerkin 0.885 (bound 0.117); kappa 15: Galerkin 0.220 (bound 0.120); kappa 33: Galerkin 1.172 (bound 0.278); kappa 34: Galerkin 2.690 (bound 0.296); kappa 35: Galerkin 2.058 (bound 0.312)
+exp27 H1 strong fixed: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (631 s) | table: floor/bound median 1.085 max 1.58 | Galerkin norm/bound median 1.336 max 94.65 | ||U|| < 1 at 72 of 81 (oracle: 81) | median Galerkin norm 0.219, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 22.783, floor 0.348, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 6.766, floor 0.408, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.068, floor 0.278, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 80 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.081, max 6.74 | largest ||U^k|| inside: k=1: 22.8, k=2: 35.7, k=3: 58.1, k=4: 94.3, k=5: 153
+     kappa 31.0: ||U^k||, k=1..5: 22.8 35.7 58.1 94.3 153 | rho 1.62
+     kappa 32.0: ||U^k||, k=1..5: 6.77 3.63 2.05 1.15 0.647 | rho 0.559
+     kappa 29.4: ||U^k||, k=1..5: 4.07 3.56 3 2.52 2.11 | rho 0.838
+     outside: kappa 13: Galerkin 0.214 (bound 0.114); kappa 14: Galerkin 0.598 (bound 0.117); kappa 15: Galerkin 0.170 (bound 0.120); kappa 33: Galerkin 1.144 (bound 0.278); kappa 34: Galerkin 1.912 (bound 0.296); kappa 35: Galerkin 1.862 (bound 0.312)
+ seed 1 (625 s) | table: floor/bound median 1.081 max 1.69 | Galerkin norm/bound median 1.505 max 117.66 | ||U|| < 1 at 70 of 81 (oracle: 81) | median Galerkin norm 0.252, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 28.322, floor 0.371, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 7.426, floor 0.437, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.339, floor 0.295, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 80 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.082, max 10.83 | largest ||U^k|| inside: k=1: 28.3, k=2: 75.2, k=3: 197, k=4: 513, k=5: 1.34e+03
+     kappa 31.0: ||U^k||, k=1..5: 28.3 75.2 197 513 1.34e+03 | rho 2.61
+     kappa 32.0: ||U^k||, k=1..5: 7.43 4.93 3.39 2.32 1.59 | rho 0.681
+     kappa 29.4: ||U^k||, k=1..5: 4.34 3.92 3.41 2.95 2.54 | rho 0.862
+     outside: kappa 13: Galerkin 0.205 (bound 0.114); kappa 14: Galerkin 0.409 (bound 0.117); kappa 15: Galerkin 0.159 (bound 0.120); kappa 33: Galerkin 1.289 (bound 0.278); kappa 34: Galerkin 2.425 (bound 0.296); kappa 35: Galerkin 1.628 (bound 0.312)
+exp27 H1 strong param: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (633 s) | table: floor/bound median 1.007 max 1.02 | Galerkin norm/bound median 1.047 max 15.33 | ||U|| < 1 at 77 of 81 (oracle: 81) | median Galerkin norm 0.195, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 3.690, floor 0.242, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 29.4: Galerkin 3.192, floor 0.223, bound 0.221, oracle 0.221, resonance 5.8e-05; kappa 32.0: Galerkin 2.515, floor 0.261, bound 0.258, oracle 0.258, resonance 9.0e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 79 of 81 | rho/bound: median 1.007, max 2.02 | largest ||U^k|| inside: k=1: 3.69, k=2: 1.71, k=3: 0.803, k=4: 0.364, k=5: 0.163
+     kappa 31.0: ||U^k||, k=1..5: 3.69 0.456 0.206 0.0367 0.0127 | rho 0.261
+     kappa 29.4: ||U^k||, k=1..5: 3.19 1.71 0.803 0.364 0.163 | rho 0.446
+     kappa 32.0: ||U^k||, k=1..5: 2.51 1.11 0.467 0.192 0.0782 | rho 0.403
+     outside: kappa 13: Galerkin 0.347 (bound 0.114); kappa 14: Galerkin 0.215 (bound 0.117); kappa 15: Galerkin 0.127 (bound 0.120); kappa 33: Galerkin 0.351 (bound 0.278); kappa 34: Galerkin 0.521 (bound 0.296); kappa 35: Galerkin 1.150 (bound 0.312)
+ seed 1 (627 s) | table: floor/bound median 1.003 max 1.02 | Galerkin norm/bound median 1.034 max 20.17 | ||U|| < 1 at 77 of 81 (oracle: 81) | median Galerkin norm 0.194, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 4.854, floor 0.244, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 29.4: Galerkin 1.993, floor 0.223, bound 0.221, oracle 0.221, resonance 5.8e-05; kappa 32.0: Galerkin 1.878, floor 0.263, bound 0.258, oracle 0.258, resonance 9.0e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 80 of 81 | rho/bound: median 1.000, max 2.59 | largest ||U^k|| inside: k=1: 4.85, k=2: 2.76, k=3: 1.75, k=4: 1.09, k=5: 0.678
+     kappa 31.0: ||U^k||, k=1..5: 4.85 2.76 1.75 1.09 0.678 | rho 0.623
+     kappa 29.4: ||U^k||, k=1..5: 1.99 0.662 0.199 0.0576 0.0165 | rho 0.281
+     kappa 32.0: ||U^k||, k=1..5: 1.88 0.69 0.223 0.0689 0.021 | rho 0.301
+     outside: kappa 13: Galerkin 0.258 (bound 0.114); kappa 14: Galerkin 0.230 (bound 0.117); kappa 15: Galerkin 0.123 (bound 0.120); kappa 33: Galerkin 0.322 (bound 0.278); kappa 34: Galerkin 0.414 (bound 0.296); kappa 35: Galerkin 1.032 (bound 0.312)
+exp27 R1 const single: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (307 s) | table: floor/bound median 1.003 max 1.01 | Galerkin norm/bound median 1.135 max 1.41 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.130, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 28.8: Galerkin 0.173, floor 0.124, bound 0.123, oracle 0.126, resonance 2.3e-03; kappa 29.0: Galerkin 0.173, floor 0.124, bound 0.123, oracle 0.126, resonance 2.4e-03; kappa 28.6: Galerkin 0.172, floor 0.123, bound 0.123, oracle 0.126, resonance 2.2e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.001, max 1.01 | largest ||U^k|| inside: k=1: 0.173, k=2: 0.0192, k=3: 0.00232, k=4: 0.000283, k=5: 3.56e-05
+     kappa 28.8: ||U^k||, k=1..5: 0.173 0.0188 0.00224 0.000272 3.31e-05 | rho 0.122
+     kappa 29.0: ||U^k||, k=1..5: 0.173 0.0185 0.00221 0.000268 3.27e-05 | rho 0.122
+     kappa 28.6: ||U^k||, k=1..5: 0.172 0.019 0.00228 0.000276 3.36e-05 | rho 0.122
+     outside: kappa 13: Galerkin 0.217 (bound 0.109); kappa 14: Galerkin 0.191 (bound 0.110); kappa 15: Galerkin 0.167 (bound 0.110); kappa 33: Galerkin 0.163 (bound 0.129); kappa 34: Galerkin 0.179 (bound 0.131); kappa 35: Galerkin 0.188 (bound 0.132)
+ seed 1 (307 s) | table: floor/bound median 1.004 max 1.01 | Galerkin norm/bound median 1.173 max 1.62 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.136, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 32.0: Galerkin 0.207, floor 0.128, bound 0.128, oracle 0.130, resonance 2.6e-03; kappa 16.0: Galerkin 0.174, floor 0.112, bound 0.111, oracle 0.114, resonance 1.1e-03; kappa 31.8: Galerkin 0.199, floor 0.128, bound 0.127, oracle 0.130, resonance 2.5e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.003, max 1.01 | largest ||U^k|| inside: k=1: 0.207, k=2: 0.0192, k=3: 0.00232, k=4: 0.00029, k=5: 3.65e-05
+     kappa 32.0: ||U^k||, k=1..5: 0.207 0.0189 0.00232 0.00029 3.65e-05 | rho 0.126
+     kappa 16.0: ||U^k||, k=1..5: 0.174 0.0144 0.00156 0.000172 1.91e-05 | rho 0.111
+     kappa 31.8: ||U^k||, k=1..5: 0.199 0.0186 0.0023 0.000287 3.61e-05 | rho 0.126
+     outside: kappa 13: Galerkin 0.272 (bound 0.109); kappa 14: Galerkin 0.226 (bound 0.110); kappa 15: Galerkin 0.191 (bound 0.110); kappa 33: Galerkin 0.229 (bound 0.129); kappa 34: Galerkin 0.228 (bound 0.131); kappa 35: Galerkin 0.216 (bound 0.132)
+exp27 R1 const param: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (1244 s) | table: floor/bound median 1.002 max 1.00 | Galerkin norm/bound median 1.033 max 1.08 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.120, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 16.0: Galerkin 0.120, floor 0.111, bound 0.111, oracle 0.114, resonance 1.1e-03; kappa 16.2: Galerkin 0.119, floor 0.111, bound 0.111, oracle 0.114, resonance 1.1e-03; kappa 16.4: Galerkin 0.119, floor 0.111, bound 0.111, oracle 0.114, resonance 1.2e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 0.998, max 1.00 | largest ||U^k|| inside: k=1: 0.134, k=2: 0.0169, k=3: 0.00214, k=4: 0.000272, k=5: 3.46e-05
+     kappa 16.0: ||U^k||, k=1..5: 0.12 0.0132 0.00146 0.000162 1.79e-05 | rho 0.111
+     kappa 16.2: ||U^k||, k=1..5: 0.119 0.0131 0.00146 0.000162 1.8e-05 | rho 0.111
+     kappa 16.4: ||U^k||, k=1..5: 0.119 0.0131 0.00146 0.000162 1.8e-05 | rho 0.111
+     outside: kappa 13: Galerkin 0.116 (bound 0.109); kappa 14: Galerkin 0.118 (bound 0.110); kappa 15: Galerkin 0.120 (bound 0.110); kappa 33: Galerkin 0.136 (bound 0.129); kappa 34: Galerkin 0.137 (bound 0.131); kappa 35: Galerkin 0.138 (bound 0.132)
+ seed 1 (1104 s) | table: floor/bound median 1.002 max 1.00 | Galerkin norm/bound median 1.038 max 1.07 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.123, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 25.4: Galerkin 0.128, floor 0.119, bound 0.119, oracle 0.122, resonance 1.9e-03; kappa 25.2: Galerkin 0.127, floor 0.119, bound 0.119, oracle 0.121, resonance 1.8e-03; kappa 25.6: Galerkin 0.128, floor 0.119, bound 0.119, oracle 0.122, resonance 2.0e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.000, max 1.00 | largest ||U^k|| inside: k=1: 0.129, k=2: 0.0164, k=3: 0.0021, k=4: 0.000268, k=5: 3.41e-05
+     kappa 25.4: ||U^k||, k=1..5: 0.128 0.015 0.00179 0.000213 2.53e-05 | rho 0.119
+     kappa 25.2: ||U^k||, k=1..5: 0.127 0.015 0.00178 0.000211 2.51e-05 | rho 0.119
+     kappa 25.6: ||U^k||, k=1..5: 0.128 0.0151 0.00179 0.000214 2.55e-05 | rho 0.119
+     outside: kappa 13: Galerkin 0.111 (bound 0.109); kappa 14: Galerkin 0.114 (bound 0.110); kappa 15: Galerkin 0.116 (bound 0.110); kappa 33: Galerkin 0.132 (bound 0.129); kappa 34: Galerkin 0.136 (bound 0.131); kappa 35: Galerkin 0.138 (bound 0.132)
+
+=== all nine cases with the EXACT objective for each sampled wavenumber (EXACT=1), run on Jan Willem's Mac on 27 November 2026
+exp27 H1 smooth single: EXACT objective, 100000 steps
+ seed 0 (103 s) | table: floor/bound median 1.001 max 1.00 | Galerkin norm/bound median 1.001 max 1.01 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.109, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 31.8: Galerkin 0.120, floor 0.118, bound 0.118, oracle 0.118, resonance 8.2e-05; kappa 32.0: Galerkin 0.119, floor 0.119, bound 0.118, oracle 0.118, resonance 1.7e-04; kappa 31.6: Galerkin 0.118, floor 0.118, bound 0.118, oracle 0.118, resonance 3.3e-04
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.001, max 1.00 | largest ||U^k|| inside: k=1: 0.12, k=2: 0.0142, k=3: 0.00168, k=4: 0.000199, k=5: 2.36e-05
+     kappa 31.8: ||U^k||, k=1..5: 0.12 0.0142 0.00168 0.000199 2.35e-05 | rho 0.118
+     kappa 32.0: ||U^k||, k=1..5: 0.119 0.0141 0.00168 0.000199 2.36e-05 | rho 0.119
+     kappa 31.6: ||U^k||, k=1..5: 0.118 0.014 0.00165 0.000195 2.3e-05 | rho 0.118
+     outside: kappa 13: Galerkin 0.102 (bound 0.101); kappa 14: Galerkin 0.102 (bound 0.102); kappa 15: Galerkin 0.103 (bound 0.102); kappa 33: Galerkin 0.120 (bound 0.120); kappa 34: Galerkin 0.122 (bound 0.121); kappa 35: Galerkin 0.124 (bound 0.123)
+ seed 1 (102 s) | table: floor/bound median 1.001 max 1.00 | Galerkin norm/bound median 1.001 max 1.01 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.109, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 22.4: Galerkin 0.109, floor 0.108, bound 0.108, oracle 0.108, resonance 4.4e-05; kappa 31.8: Galerkin 0.119, floor 0.118, bound 0.118, oracle 0.118, resonance 8.2e-05; kappa 32.0: Galerkin 0.119, floor 0.119, bound 0.118, oracle 0.118, resonance 1.7e-04
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.001, max 1.00 | largest ||U^k|| inside: k=1: 0.119, k=2: 0.0141, k=3: 0.00168, k=4: 0.000199, k=5: 2.36e-05
+     kappa 22.4: ||U^k||, k=1..5: 0.109 0.0117 0.00126 0.000135 1.46e-05 | rho 0.108
+     kappa 31.8: ||U^k||, k=1..5: 0.119 0.0141 0.00167 0.000197 2.34e-05 | rho 0.118
+     kappa 32.0: ||U^k||, k=1..5: 0.119 0.0141 0.00168 0.000199 2.36e-05 | rho 0.119
+     outside: kappa 13: Galerkin 0.102 (bound 0.101); kappa 14: Galerkin 0.102 (bound 0.102); kappa 15: Galerkin 0.103 (bound 0.102); kappa 33: Galerkin 0.120 (bound 0.120); kappa 34: Galerkin 0.122 (bound 0.121); kappa 35: Galerkin 0.124 (bound 0.123)
+exp27 H1 smooth single: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (158 s) | table: floor/bound median 1.003 max 1.01 | Galerkin norm/bound median 1.007 max 3.41 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.111, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 19.2: Galerkin 0.358, floor 0.105, bound 0.105, oracle 0.105, resonance 2.8e-05; kappa 31.8: Galerkin 0.350, floor 0.119, bound 0.118, oracle 0.118, resonance 8.2e-05; kappa 22.4: Galerkin 0.318, floor 0.108, bound 0.108, oracle 0.108, resonance 4.4e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.003, max 1.02 | largest ||U^k|| inside: k=1: 0.358, k=2: 0.0401, k=3: 0.00468, k=4: 0.000553, k=5: 6.58e-05
+     kappa 19.2: ||U^k||, k=1..5: 0.358 0.0328 0.00318 0.000316 3.18e-05 | rho 0.105
+     kappa 31.8: ||U^k||, k=1..5: 0.35 0.0401 0.00468 0.000553 6.58e-05 | rho 0.121
+     kappa 22.4: ||U^k||, k=1..5: 0.318 0.0258 0.00229 0.000208 1.91e-05 | rho 0.108
+     outside: kappa 13: Galerkin 0.102 (bound 0.101); kappa 14: Galerkin 0.103 (bound 0.102); kappa 15: Galerkin 0.103 (bound 0.102); kappa 33: Galerkin 0.122 (bound 0.120); kappa 34: Galerkin 0.124 (bound 0.121); kappa 35: Galerkin 0.769 (bound 0.123)
+ seed 1 (158 s) | table: floor/bound median 1.004 max 1.01 | Galerkin norm/bound median 1.013 max 4.51 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.112, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 19.2: Galerkin 0.474, floor 0.106, bound 0.105, oracle 0.105, resonance 2.8e-05; kappa 16.0: Galerkin 0.365, floor 0.104, bound 0.103, oracle 0.103, resonance 2.7e-05; kappa 31.8: Galerkin 0.413, floor 0.118, bound 0.118, oracle 0.118, resonance 8.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.004, max 1.01 | largest ||U^k|| inside: k=1: 0.474, k=2: 0.0447, k=3: 0.00494, k=4: 0.000556, k=5: 6.36e-05
+     kappa 19.2: ||U^k||, k=1..5: 0.474 0.0358 0.00337 0.000339 3.49e-05 | rho 0.105
+     kappa 16.0: ||U^k||, k=1..5: 0.365 0.0294 0.00252 0.000224 2.07e-05 | rho 0.104
+     kappa 31.8: ||U^k||, k=1..5: 0.413 0.0447 0.00494 0.000556 6.36e-05 | rho 0.12
+     outside: kappa 13: Galerkin 0.125 (bound 0.101); kappa 14: Galerkin 0.103 (bound 0.102); kappa 15: Galerkin 0.104 (bound 0.102); kappa 33: Galerkin 0.121 (bound 0.120); kappa 34: Galerkin 0.124 (bound 0.121); kappa 35: Galerkin 1.068 (bound 0.123)
+exp27 H1 smooth param: EXACT objective, 100000 steps
+ seed 0 (491 s) | table: floor/bound median 1.000 max 1.00 | Galerkin norm/bound median 1.000 max 1.00 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.109, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 16.0: Galerkin 0.103, floor 0.103, bound 0.103, oracle 0.103, resonance 2.7e-05; kappa 16.2: Galerkin 0.103, floor 0.103, bound 0.103, oracle 0.103, resonance 1.5e-04; kappa 16.4: Galerkin 0.103, floor 0.103, bound 0.103, oracle 0.103, resonance 2.8e-04
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.000, max 1.00 | largest ||U^k|| inside: k=1: 0.118, k=2: 0.014, k=3: 0.00166, k=4: 0.000196, k=5: 2.32e-05
+     kappa 16.0: ||U^k||, k=1..5: 0.103 0.0106 0.00109 0.000112 1.16e-05 | rho 0.103
+     kappa 16.2: ||U^k||, k=1..5: 0.103 0.0106 0.0011 0.000113 1.16e-05 | rho 0.103
+     kappa 16.4: ||U^k||, k=1..5: 0.103 0.0106 0.0011 0.000113 1.17e-05 | rho 0.103
+     outside: kappa 13: Galerkin 0.101 (bound 0.101); kappa 14: Galerkin 0.102 (bound 0.102); kappa 15: Galerkin 0.102 (bound 0.102); kappa 33: Galerkin 0.120 (bound 0.120); kappa 34: Galerkin 0.121 (bound 0.121); kappa 35: Galerkin 0.123 (bound 0.123)
+ seed 1 (498 s) | table: floor/bound median 1.000 max 1.00 | Galerkin norm/bound median 1.000 max 1.00 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.109, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 31.8: Galerkin 0.118, floor 0.118, bound 0.118, oracle 0.118, resonance 8.2e-05; kappa 32.0: Galerkin 0.118, floor 0.118, bound 0.118, oracle 0.118, resonance 1.7e-04; kappa 25.6: Galerkin 0.111, floor 0.111, bound 0.111, oracle 0.111, resonance 7.6e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.000, max 1.00 | largest ||U^k|| inside: k=1: 0.118, k=2: 0.014, k=3: 0.00166, k=4: 0.000196, k=5: 2.32e-05
+     kappa 31.8: ||U^k||, k=1..5: 0.118 0.014 0.00165 0.000195 2.3e-05 | rho 0.118
+     kappa 32.0: ||U^k||, k=1..5: 0.118 0.014 0.00166 0.000196 2.32e-05 | rho 0.118
+     kappa 25.6: ||U^k||, k=1..5: 0.111 0.0122 0.00135 0.00015 1.66e-05 | rho 0.111
+     outside: kappa 13: Galerkin 0.101 (bound 0.101); kappa 14: Galerkin 0.102 (bound 0.102); kappa 15: Galerkin 0.102 (bound 0.102); kappa 33: Galerkin 0.120 (bound 0.120); kappa 34: Galerkin 0.121 (bound 0.121); kappa 35: Galerkin 0.123 (bound 0.123)
+exp27 H1 smooth param: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (632 s) | table: floor/bound median 1.002 max 1.00 | Galerkin norm/bound median 1.005 max 2.57 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.111, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 16.0: Galerkin 0.264, floor 0.103, bound 0.103, oracle 0.103, resonance 2.7e-05; kappa 25.6: Galerkin 0.240, floor 0.111, bound 0.111, oracle 0.111, resonance 7.6e-05; kappa 31.8: Galerkin 0.241, floor 0.118, bound 0.118, oracle 0.118, resonance 8.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.002, max 1.01 | largest ||U^k|| inside: k=1: 0.264, k=2: 0.0244, k=3: 0.0027, k=4: 0.000313, k=5: 3.68e-05
+     kappa 16.0: ||U^k||, k=1..5: 0.264 0.0244 0.00241 0.000243 2.46e-05 | rho 0.103
+     kappa 25.6: ||U^k||, k=1..5: 0.24 0.0211 0.00203 0.000206 2.17e-05 | rho 0.111
+     kappa 31.8: ||U^k||, k=1..5: 0.241 0.0242 0.0027 0.000313 3.68e-05 | rho 0.119
+     outside: kappa 13: Galerkin 0.104 (bound 0.101); kappa 14: Galerkin 0.103 (bound 0.102); kappa 15: Galerkin 0.103 (bound 0.102); kappa 33: Galerkin 0.120 (bound 0.120); kappa 34: Galerkin 0.122 (bound 0.121); kappa 35: Galerkin 0.472 (bound 0.123)
+ seed 1 (625 s) | table: floor/bound median 1.003 max 1.01 | Galerkin norm/bound median 1.011 max 3.75 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.113, median bound 0.109 | amplified modes 5..10
+     worst inside: kappa 19.2: Galerkin 0.394, floor 0.105, bound 0.105, oracle 0.105, resonance 2.8e-05; kappa 22.4: Galerkin 0.365, floor 0.108, bound 0.108, oracle 0.108, resonance 4.4e-05; kappa 16.0: Galerkin 0.330, floor 0.103, bound 0.103, oracle 0.103, resonance 2.7e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.003, max 1.01 | largest ||U^k|| inside: k=1: 0.394, k=2: 0.029, k=3: 0.00268, k=4: 0.000284, k=5: 3.26e-05
+     kappa 19.2: ||U^k||, k=1..5: 0.394 0.029 0.00259 0.000254 2.59e-05 | rho 0.105
+     kappa 22.4: ||U^k||, k=1..5: 0.365 0.0277 0.00238 0.000227 2.29e-05 | rho 0.108
+     kappa 16.0: ||U^k||, k=1..5: 0.33 0.0281 0.00268 0.000266 2.68e-05 | rho 0.103
+     outside: kappa 13: Galerkin 0.107 (bound 0.101); kappa 14: Galerkin 0.103 (bound 0.102); kappa 15: Galerkin 0.103 (bound 0.102); kappa 33: Galerkin 0.121 (bound 0.120); kappa 34: Galerkin 0.123 (bound 0.121); kappa 35: Galerkin 0.541 (bound 0.123)
+exp27 H1 layered single: EXACT objective, 100000 steps
+ seed 0 (103 s) | table: floor/bound median 1.002 max 1.01 | Galerkin norm/bound median 1.007 max 4.27 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.118, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 22.6: Galerkin 0.488, floor 0.114, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 27.4: Galerkin 0.496, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 30.2: Galerkin 0.330, floor 0.130, bound 0.129, oracle 0.129, resonance 9.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.002, max 1.01 | largest ||U^k|| inside: k=1: 0.496, k=2: 0.047, k=3: 0.00528, k=4: 0.000617, k=5: 7.36e-05
+     kappa 22.6: ||U^k||, k=1..5: 0.488 0.0452 0.00477 0.000522 5.81e-05 | rho 0.114
+     kappa 27.4: ||U^k||, k=1..5: 0.496 0.047 0.00528 0.000617 7.36e-05 | rho 0.122
+     kappa 30.2: ||U^k||, k=1..5: 0.33 0.0354 0.00432 0.000543 6.9e-05 | rho 0.129
+     outside: kappa 13: Galerkin 0.106 (bound 0.103); kappa 14: Galerkin 0.107 (bound 0.104); kappa 15: Galerkin 0.373 (bound 0.105); kappa 33: Galerkin 0.139 (bound 0.136); kappa 34: Galerkin 0.144 (bound 0.139); kappa 35: Galerkin 1.261 (bound 0.142)
+ seed 1 (102 s) | table: floor/bound median 1.002 max 1.01 | Galerkin norm/bound median 1.007 max 4.42 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.118, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 27.4: Galerkin 0.543, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 22.6: Galerkin 0.427, floor 0.114, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 30.2: Galerkin 0.319, floor 0.130, bound 0.129, oracle 0.129, resonance 9.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.002, max 1.01 | largest ||U^k|| inside: k=1: 0.543, k=2: 0.0504, k=3: 0.00562, k=4: 0.000654, k=5: 7.76e-05
+     kappa 27.4: ||U^k||, k=1..5: 0.543 0.0504 0.00562 0.000654 7.76e-05 | rho 0.122
+     kappa 22.6: ||U^k||, k=1..5: 0.427 0.039 0.00414 0.000454 5.07e-05 | rho 0.114
+     kappa 30.2: ||U^k||, k=1..5: 0.319 0.0339 0.00413 0.000519 6.6e-05 | rho 0.129
+     outside: kappa 13: Galerkin 0.106 (bound 0.103); kappa 14: Galerkin 0.107 (bound 0.104); kappa 15: Galerkin 0.370 (bound 0.105); kappa 33: Galerkin 0.139 (bound 0.136); kappa 34: Galerkin 0.144 (bound 0.139); kappa 35: Galerkin 1.259 (bound 0.142)
+exp27 H1 layered single: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (158 s) | table: floor/bound median 1.006 max 1.02 | Galerkin norm/bound median 1.025 max 20.18 | ||U|| < 1 at 79 of 81 (oracle: 81) | median Galerkin norm 0.121, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 22.6: Galerkin 2.307, floor 0.115, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 27.4: Galerkin 1.465, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 30.2: Galerkin 0.629, floor 0.130, bound 0.129, oracle 0.129, resonance 9.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.004, max 1.02 | largest ||U^k|| inside: k=1: 2.31, k=2: 0.0966, k=3: 0.0193, k=4: 0.00114, k=5: 0.000185
+     kappa 22.6: ||U^k||, k=1..5: 2.31 0.0966 0.0193 0.00114 0.000185 | rho 0.113
+     kappa 27.4: ||U^k||, k=1..5: 1.46 0.0555 0.0112 0.000918 0.000125 | rho 0.117
+     kappa 30.2: ||U^k||, k=1..5: 0.629 0.0457 0.00524 0.000591 6.99e-05 | rho 0.128
+     outside: kappa 13: Galerkin 0.107 (bound 0.103); kappa 14: Galerkin 0.111 (bound 0.104); kappa 15: Galerkin 0.599 (bound 0.105); kappa 33: Galerkin 0.139 (bound 0.136); kappa 34: Galerkin 0.142 (bound 0.139); kappa 35: Galerkin 1.379 (bound 0.142)
+ seed 1 (158 s) | table: floor/bound median 1.006 max 1.01 | Galerkin norm/bound median 1.020 max 13.97 | ||U|| < 1 at 79 of 81 (oracle: 81) | median Galerkin norm 0.121, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 22.6: Galerkin 1.598, floor 0.115, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 27.4: Galerkin 1.384, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 30.2: Galerkin 0.360, floor 0.130, bound 0.129, oracle 0.129, resonance 9.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.006, max 1.02 | largest ||U^k|| inside: k=1: 1.6, k=2: 0.0534, k=3: 0.0107, k=4: 0.000843, k=5: 0.000115
+     kappa 22.6: ||U^k||, k=1..5: 1.6 0.0455 0.01 0.000502 8.15e-05 | rho 0.114
+     kappa 27.4: ||U^k||, k=1..5: 1.38 0.0534 0.0107 0.000843 0.000115 | rho 0.119
+     kappa 30.2: ||U^k||, k=1..5: 0.36 0.0187 0.00234 0.0003 3.88e-05 | rho 0.13
+     outside: kappa 13: Galerkin 0.107 (bound 0.103); kappa 14: Galerkin 0.107 (bound 0.104); kappa 15: Galerkin 0.378 (bound 0.105); kappa 33: Galerkin 0.139 (bound 0.136); kappa 34: Galerkin 0.142 (bound 0.139); kappa 35: Galerkin 1.165 (bound 0.142)
+exp27 H1 layered param: EXACT objective, 100000 steps
+ seed 0 (491 s) | table: floor/bound median 1.000 max 1.00 | Galerkin norm/bound median 1.000 max 1.12 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.117, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 22.6: Galerkin 0.129, floor 0.114, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 27.4: Galerkin 0.125, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 30.2: Galerkin 0.129, floor 0.129, bound 0.129, oracle 0.129, resonance 9.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.000, max 1.00 | largest ||U^k|| inside: k=1: 0.133, k=2: 0.0178, k=3: 0.00238, k=4: 0.000317, k=5: 4.23e-05
+     kappa 22.6: ||U^k||, k=1..5: 0.129 0.0145 0.00166 0.00019 2.17e-05 | rho 0.114
+     kappa 27.4: ||U^k||, k=1..5: 0.125 0.0154 0.00189 0.000232 2.85e-05 | rho 0.123
+     kappa 30.2: ||U^k||, k=1..5: 0.129 0.0167 0.00215 0.000277 3.57e-05 | rho 0.129
+     outside: kappa 13: Galerkin 0.103 (bound 0.103); kappa 14: Galerkin 0.104 (bound 0.104); kappa 15: Galerkin 0.106 (bound 0.105); kappa 33: Galerkin 0.136 (bound 0.136); kappa 34: Galerkin 0.139 (bound 0.139); kappa 35: Galerkin 0.224 (bound 0.142)
+ seed 1 (497 s) | table: floor/bound median 1.000 max 1.00 | Galerkin norm/bound median 1.000 max 1.02 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.117, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 22.6: Galerkin 0.116, floor 0.114, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 27.4: Galerkin 0.124, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 19.8: Galerkin 0.110, floor 0.110, bound 0.110, oracle 0.110, resonance 1.2e-04
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.000, max 1.00 | largest ||U^k|| inside: k=1: 0.133, k=2: 0.0178, k=3: 0.00238, k=4: 0.000317, k=5: 4.23e-05
+     kappa 22.6: ||U^k||, k=1..5: 0.116 0.0132 0.00151 0.000172 1.97e-05 | rho 0.114
+     kappa 27.4: ||U^k||, k=1..5: 0.124 0.0153 0.00187 0.00023 2.83e-05 | rho 0.123
+     kappa 19.8: ||U^k||, k=1..5: 0.11 0.0122 0.00134 0.000148 1.64e-05 | rho 0.11
+     outside: kappa 13: Galerkin 0.103 (bound 0.103); kappa 14: Galerkin 0.104 (bound 0.104); kappa 15: Galerkin 0.109 (bound 0.105); kappa 33: Galerkin 0.136 (bound 0.136); kappa 34: Galerkin 0.139 (bound 0.139); kappa 35: Galerkin 0.152 (bound 0.142)
+exp27 H1 layered param: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (632 s) | table: floor/bound median 1.004 max 1.01 | Galerkin norm/bound median 1.006 max 5.73 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.118, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 27.4: Galerkin 0.704, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 22.6: Galerkin 0.528, floor 0.115, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 30.2: Galerkin 0.227, floor 0.130, bound 0.129, oracle 0.129, resonance 9.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.004, max 1.01 | largest ||U^k|| inside: k=1: 0.704, k=2: 0.0493, k=3: 0.0063, k=4: 0.000715, k=5: 8.59e-05
+     kappa 27.4: ||U^k||, k=1..5: 0.704 0.0493 0.0063 0.000715 8.59e-05 | rho 0.122
+     kappa 22.6: ||U^k||, k=1..5: 0.528 0.0218 0.00282 0.000256 2.89e-05 | rho 0.115
+     kappa 30.2: ||U^k||, k=1..5: 0.227 0.0226 0.00287 0.000368 4.75e-05 | rho 0.129
+     outside: kappa 13: Galerkin 0.105 (bound 0.103); kappa 14: Galerkin 0.105 (bound 0.104); kappa 15: Galerkin 0.156 (bound 0.105); kappa 33: Galerkin 0.139 (bound 0.136); kappa 34: Galerkin 0.141 (bound 0.139); kappa 35: Galerkin 0.720 (bound 0.142)
+ seed 1 (625 s) | table: floor/bound median 1.002 max 1.00 | Galerkin norm/bound median 1.004 max 7.57 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.117, median bound 0.117 | amplified modes 6..12
+     worst inside: kappa 22.6: Galerkin 0.865, floor 0.115, bound 0.114, oracle 0.114, resonance 1.2e-05; kappa 27.4: Galerkin 0.474, floor 0.123, bound 0.123, oracle 0.123, resonance 3.1e-05; kappa 30.2: Galerkin 0.197, floor 0.129, bound 0.129, oracle 0.129, resonance 9.2e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.002, max 1.00 | largest ||U^k|| inside: k=1: 0.865, k=2: 0.0309, k=3: 0.0062, k=4: 0.000447, k=5: 6.29e-05
+     kappa 22.6: ||U^k||, k=1..5: 0.865 0.0309 0.0062 0.000447 6.29e-05 | rho 0.114
+     kappa 27.4: ||U^k||, k=1..5: 0.474 0.024 0.00311 0.000339 4.13e-05 | rho 0.123
+     kappa 30.2: ||U^k||, k=1..5: 0.197 0.0192 0.00245 0.000315 4.06e-05 | rho 0.129
+     outside: kappa 13: Galerkin 0.104 (bound 0.103); kappa 14: Galerkin 0.105 (bound 0.104); kappa 15: Galerkin 0.182 (bound 0.105); kappa 33: Galerkin 0.137 (bound 0.136); kappa 34: Galerkin 0.140 (bound 0.139); kappa 35: Galerkin 0.571 (bound 0.142)
+exp27 H1 strong single: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (158 s) | table: floor/bound median 1.084 max 1.54 | Galerkin norm/bound median 1.499 max 682.03 | ||U|| < 1 at 69 of 81 (oracle: 81) | median Galerkin norm 0.242, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 164.177, floor 0.339, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 7.617, floor 0.398, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.222, floor 0.271, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 80 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.083, max 56.39 | largest ||U^k|| inside: k=1: 164, k=2: 2.22e+03, k=3: 3.02e+04, k=4: 4.09e+05, k=5: 5.56e+06
+     kappa 31.0: ||U^k||, k=1..5: 164 2.22e+03 3.02e+04 4.09e+05 5.56e+06 | rho 13.6
+     kappa 32.0: ||U^k||, k=1..5: 7.62 4.81 3.21 2.15 1.44 | rho 0.669
+     kappa 29.4: ||U^k||, k=1..5: 4.22 3.54 2.86 2.3 1.84 | rho 0.802
+     outside: kappa 13: Galerkin 0.266 (bound 0.114); kappa 14: Galerkin 0.829 (bound 0.117); kappa 15: Galerkin 0.229 (bound 0.120); kappa 33: Galerkin 1.086 (bound 0.278); kappa 34: Galerkin 2.236 (bound 0.296); kappa 35: Galerkin 1.866 (bound 0.312)
+ seed 1 (158 s) | table: floor/bound median 1.087 max 1.54 | Galerkin norm/bound median 1.546 max 233.32 | ||U|| < 1 at 68 of 81 (oracle: 81) | median Galerkin norm 0.266, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 56.165, floor 0.340, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 7.421, floor 0.398, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.851, floor 0.272, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 80 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.093, max 17.17 | largest ||U^k|| inside: k=1: 56.2, k=2: 230, k=3: 952, k=4: 3.94e+03, k=5: 1.63e+04
+     kappa 31.0: ||U^k||, k=1..5: 56.2 230 952 3.94e+03 1.63e+04 | rho 4.13
+     kappa 32.0: ||U^k||, k=1..5: 7.42 4.59 3.02 1.99 1.31 | rho 0.657
+     kappa 29.4: ||U^k||, k=1..5: 4.85 3.62 2.63 1.9 1.38 | rho 0.723
+     outside: kappa 13: Galerkin 0.255 (bound 0.114); kappa 14: Galerkin 0.885 (bound 0.117); kappa 15: Galerkin 0.220 (bound 0.120); kappa 33: Galerkin 1.172 (bound 0.278); kappa 34: Galerkin 2.690 (bound 0.296); kappa 35: Galerkin 2.058 (bound 0.312)
+exp27 H1 strong single: EXACT objective, 100000 steps
+ seed 0 (103 s) | table: floor/bound median 1.086 max 1.53 | Galerkin norm/bound median 1.314 max 61.35 | ||U|| < 1 at 71 of 81 (oracle: 81) | median Galerkin norm 0.216, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 14.768, floor 0.337, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 7.635, floor 0.395, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.902, floor 0.269, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.087, max 3.93 | largest ||U^k|| inside: k=1: 14.8, k=2: 13.4, k=3: 12.8, k=4: 12.1, k=5: 11.5
+     kappa 31.0: ||U^k||, k=1..5: 14.8 13.4 12.8 12.1 11.5 | rho 0.947
+     kappa 32.0: ||U^k||, k=1..5: 7.63 4.28 2.55 1.53 0.917 | rho 0.599
+     kappa 29.4: ||U^k||, k=1..5: 4.9 3.41 2.31 1.55 1.04 | rho 0.67
+     outside: kappa 13: Galerkin 0.362 (bound 0.114); kappa 14: Galerkin 0.504 (bound 0.117); kappa 15: Galerkin 0.220 (bound 0.120); kappa 33: Galerkin 1.015 (bound 0.278); kappa 34: Galerkin 2.113 (bound 0.296); kappa 35: Galerkin 1.937 (bound 0.312)
+ seed 1 (103 s) | table: floor/bound median 1.086 max 1.53 | Galerkin norm/bound median 1.310 max 62.15 | ||U|| < 1 at 71 of 81 (oracle: 81) | median Galerkin norm 0.211, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 14.961, floor 0.337, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 7.628, floor 0.395, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.891, floor 0.269, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.087, max 4.01 | largest ||U^k|| inside: k=1: 15, k=2: 13.8, k=3: 13.4, k=4: 13, k=5: 12.5
+     kappa 31.0: ||U^k||, k=1..5: 15 13.8 13.4 13 12.5 | rho 0.965
+     kappa 32.0: ||U^k||, k=1..5: 7.63 4.27 2.55 1.52 0.912 | rho 0.598
+     kappa 29.4: ||U^k||, k=1..5: 4.89 3.41 2.3 1.55 1.04 | rho 0.67
+     outside: kappa 13: Galerkin 0.362 (bound 0.114); kappa 14: Galerkin 0.505 (bound 0.117); kappa 15: Galerkin 0.220 (bound 0.120); kappa 33: Galerkin 1.014 (bound 0.278); kappa 34: Galerkin 2.107 (bound 0.296); kappa 35: Galerkin 1.935 (bound 0.312)
+exp27 H1 strong fixed: EXACT objective, 100000 steps
+ seed 0 (491 s) | table: floor/bound median 1.080 max 1.61 | Galerkin norm/bound median 1.281 max 276.82 | ||U|| < 1 at 70 of 81 (oracle: 81) | median Galerkin norm 0.209, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 66.636, floor 0.355, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 7.082, floor 0.417, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.598, floor 0.283, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 80 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.076, max 26.80 | largest ||U^k|| inside: k=1: 66.6, k=2: 434, k=3: 2.8e+03, k=4: 1.81e+04, k=5: 1.17e+05
+     kappa 31.0: ||U^k||, k=1..5: 66.6 434 2.8e+03 1.81e+04 1.17e+05 | rho 6.45
+     kappa 32.0: ||U^k||, k=1..5: 7.08 4.01 2.39 1.42 0.84 | rho 0.59
+     kappa 29.4: ||U^k||, k=1..5: 4.6 3.73 2.91 2.25 1.74 | rho 0.771
+     outside: kappa 13: Galerkin 0.260 (bound 0.114); kappa 14: Galerkin 0.431 (bound 0.117); kappa 15: Galerkin 0.185 (bound 0.120); kappa 33: Galerkin 1.127 (bound 0.278); kappa 34: Galerkin 1.834 (bound 0.296); kappa 35: Galerkin 1.663 (bound 0.312)
+ seed 1 (497 s) | table: floor/bound median 1.077 max 1.63 | Galerkin norm/bound median 1.300 max 123.99 | ||U|| < 1 at 70 of 81 (oracle: 81) | median Galerkin norm 0.223, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 29.847, floor 0.359, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 6.298, floor 0.421, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.491, floor 0.286, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 80 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.072, max 12.32 | largest ||U^k|| inside: k=1: 29.8, k=2: 89.9, k=3: 267, k=4: 792, k=5: 2.35e+03
+     kappa 31.0: ||U^k||, k=1..5: 29.8 89.9 267 792 2.35e+03 | rho 2.97
+     kappa 32.0: ||U^k||, k=1..5: 6.3 3.17 1.72 0.929 0.5 | rho 0.535
+     kappa 29.4: ||U^k||, k=1..5: 4.49 3.8 3.07 2.47 1.97 | rho 0.8
+     outside: kappa 13: Galerkin 0.250 (bound 0.114); kappa 14: Galerkin 0.399 (bound 0.117); kappa 15: Galerkin 0.168 (bound 0.120); kappa 33: Galerkin 1.258 (bound 0.278); kappa 34: Galerkin 1.816 (bound 0.296); kappa 35: Galerkin 1.659 (bound 0.312)
+exp27 H1 strong fixed: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (631 s) | table: floor/bound median 1.085 max 1.58 | Galerkin norm/bound median 1.336 max 94.65 | ||U|| < 1 at 72 of 81 (oracle: 81) | median Galerkin norm 0.219, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 22.783, floor 0.348, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 6.766, floor 0.408, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.068, floor 0.278, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 80 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.081, max 6.74 | largest ||U^k|| inside: k=1: 22.8, k=2: 35.7, k=3: 58.1, k=4: 94.3, k=5: 153
+     kappa 31.0: ||U^k||, k=1..5: 22.8 35.7 58.1 94.3 153 | rho 1.62
+     kappa 32.0: ||U^k||, k=1..5: 6.77 3.63 2.05 1.15 0.647 | rho 0.559
+     kappa 29.4: ||U^k||, k=1..5: 4.07 3.56 3 2.52 2.11 | rho 0.838
+     outside: kappa 13: Galerkin 0.214 (bound 0.114); kappa 14: Galerkin 0.598 (bound 0.117); kappa 15: Galerkin 0.170 (bound 0.120); kappa 33: Galerkin 1.144 (bound 0.278); kappa 34: Galerkin 1.912 (bound 0.296); kappa 35: Galerkin 1.862 (bound 0.312)
+ seed 1 (625 s) | table: floor/bound median 1.081 max 1.69 | Galerkin norm/bound median 1.505 max 117.66 | ||U|| < 1 at 70 of 81 (oracle: 81) | median Galerkin norm 0.252, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 28.322, floor 0.371, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 32.0: Galerkin 7.426, floor 0.437, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 4.339, floor 0.295, bound 0.221, oracle 0.221, resonance 5.8e-05
+     rho < 1 at 80 of 81, ||U^2|| < 1 at 78 of 81 | rho/bound: median 1.082, max 10.83 | largest ||U^k|| inside: k=1: 28.3, k=2: 75.2, k=3: 197, k=4: 513, k=5: 1.34e+03
+     kappa 31.0: ||U^k||, k=1..5: 28.3 75.2 197 513 1.34e+03 | rho 2.61
+     kappa 32.0: ||U^k||, k=1..5: 7.43 4.93 3.39 2.32 1.59 | rho 0.681
+     kappa 29.4: ||U^k||, k=1..5: 4.34 3.92 3.41 2.95 2.54 | rho 0.862
+     outside: kappa 13: Galerkin 0.205 (bound 0.114); kappa 14: Galerkin 0.409 (bound 0.117); kappa 15: Galerkin 0.159 (bound 0.120); kappa 33: Galerkin 1.289 (bound 0.278); kappa 34: Galerkin 2.425 (bound 0.296); kappa 35: Galerkin 1.628 (bound 0.312)
+exp27 H1 strong param: EXACT objective, 100000 steps
+ seed 0 (491 s) | table: floor/bound median 1.000 max 1.00 | Galerkin norm/bound median 1.003 max 7.61 | ||U|| < 1 at 79 of 81 (oracle: 81) | median Galerkin norm 0.170, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 32.0: Galerkin 1.963, floor 0.259, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 1.135, floor 0.222, bound 0.221, oracle 0.221, resonance 5.8e-05; kappa 31.0: Galerkin 0.777, floor 0.241, bound 0.241, oracle 0.241, resonance 9.3e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.000, max 1.12 | largest ||U^k|| inside: k=1: 1.96, k=2: 0.604, k=3: 0.177, k=4: 0.0517, k=5: 0.015
+     kappa 32.0: ||U^k||, k=1..5: 1.96 0.604 0.177 0.0517 0.015 | rho 0.289
+     kappa 29.4: ||U^k||, k=1..5: 1.14 0.321 0.0769 0.0176 0.00395 | rho 0.227
+     kappa 31.0: ||U^k||, k=1..5: 0.777 0.0593 0.0142 0.0034 0.000818 | rho 0.241
+     outside: kappa 13: Galerkin 0.117 (bound 0.114); kappa 14: Galerkin 0.135 (bound 0.117); kappa 15: Galerkin 0.121 (bound 0.120); kappa 33: Galerkin 0.340 (bound 0.278); kappa 34: Galerkin 0.399 (bound 0.296); kappa 35: Galerkin 2.298 (bound 0.312)
+ seed 1 (498 s) | table: floor/bound median 1.000 max 1.00 | Galerkin norm/bound median 1.001 max 3.59 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.170, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 32.0: Galerkin 0.926, floor 0.258, bound 0.258, oracle 0.258, resonance 9.0e-05; kappa 29.4: Galerkin 0.610, floor 0.221, bound 0.221, oracle 0.221, resonance 5.8e-05; kappa 31.0: Galerkin 0.619, floor 0.241, bound 0.241, oracle 0.241, resonance 9.3e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.000, max 1.03 | largest ||U^k|| inside: k=1: 0.926, k=2: 0.293, k=3: 0.0831, k=4: 0.0226, k=5: 0.00608
+     kappa 32.0: ||U^k||, k=1..5: 0.926 0.293 0.0831 0.0226 0.00608 | rho 0.266
+     kappa 29.4: ||U^k||, k=1..5: 0.61 0.151 0.0338 0.00752 0.00167 | rho 0.223
+     kappa 31.0: ||U^k||, k=1..5: 0.619 0.0641 0.0159 0.00359 0.000861 | rho 0.241
+     outside: kappa 13: Galerkin 0.126 (bound 0.114); kappa 14: Galerkin 0.158 (bound 0.117); kappa 15: Galerkin 0.122 (bound 0.120); kappa 33: Galerkin 0.364 (bound 0.278); kappa 34: Galerkin 0.592 (bound 0.296); kappa 35: Galerkin 1.580 (bound 0.312)
+exp27 H1 strong param: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (633 s) | table: floor/bound median 1.007 max 1.02 | Galerkin norm/bound median 1.047 max 15.33 | ||U|| < 1 at 77 of 81 (oracle: 81) | median Galerkin norm 0.195, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 3.690, floor 0.242, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 29.4: Galerkin 3.192, floor 0.223, bound 0.221, oracle 0.221, resonance 5.8e-05; kappa 32.0: Galerkin 2.515, floor 0.261, bound 0.258, oracle 0.258, resonance 9.0e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 79 of 81 | rho/bound: median 1.007, max 2.02 | largest ||U^k|| inside: k=1: 3.69, k=2: 1.71, k=3: 0.803, k=4: 0.364, k=5: 0.163
+     kappa 31.0: ||U^k||, k=1..5: 3.69 0.456 0.206 0.0367 0.0127 | rho 0.261
+     kappa 29.4: ||U^k||, k=1..5: 3.19 1.71 0.803 0.364 0.163 | rho 0.446
+     kappa 32.0: ||U^k||, k=1..5: 2.51 1.11 0.467 0.192 0.0782 | rho 0.403
+     outside: kappa 13: Galerkin 0.347 (bound 0.114); kappa 14: Galerkin 0.215 (bound 0.117); kappa 15: Galerkin 0.127 (bound 0.120); kappa 33: Galerkin 0.351 (bound 0.278); kappa 34: Galerkin 0.521 (bound 0.296); kappa 35: Galerkin 1.150 (bound 0.312)
+ seed 1 (627 s) | table: floor/bound median 1.003 max 1.02 | Galerkin norm/bound median 1.034 max 20.17 | ||U|| < 1 at 77 of 81 (oracle: 81) | median Galerkin norm 0.194, median bound 0.167 | amplified modes 10..20
+     worst inside: kappa 31.0: Galerkin 4.854, floor 0.244, bound 0.241, oracle 0.241, resonance 9.3e-05; kappa 29.4: Galerkin 1.993, floor 0.223, bound 0.221, oracle 0.221, resonance 5.8e-05; kappa 32.0: Galerkin 1.878, floor 0.263, bound 0.258, oracle 0.258, resonance 9.0e-05
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 80 of 81 | rho/bound: median 1.000, max 2.59 | largest ||U^k|| inside: k=1: 4.85, k=2: 2.76, k=3: 1.75, k=4: 1.09, k=5: 0.678
+     kappa 31.0: ||U^k||, k=1..5: 4.85 2.76 1.75 1.09 0.678 | rho 0.623
+     kappa 29.4: ||U^k||, k=1..5: 1.99 0.662 0.199 0.0576 0.0165 | rho 0.281
+     kappa 32.0: ||U^k||, k=1..5: 1.88 0.69 0.223 0.0689 0.021 | rho 0.301
+     outside: kappa 13: Galerkin 0.258 (bound 0.114); kappa 14: Galerkin 0.230 (bound 0.117); kappa 15: Galerkin 0.123 (bound 0.120); kappa 33: Galerkin 0.322 (bound 0.278); kappa 34: Galerkin 0.414 (bound 0.296); kappa 35: Galerkin 1.032 (bound 0.312)
+exp27 R1 const single: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (307 s) | table: floor/bound median 1.003 max 1.01 | Galerkin norm/bound median 1.135 max 1.41 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.130, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 28.8: Galerkin 0.173, floor 0.124, bound 0.123, oracle 0.126, resonance 2.3e-03; kappa 29.0: Galerkin 0.173, floor 0.124, bound 0.123, oracle 0.126, resonance 2.4e-03; kappa 28.6: Galerkin 0.172, floor 0.123, bound 0.123, oracle 0.126, resonance 2.2e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.001, max 1.01 | largest ||U^k|| inside: k=1: 0.173, k=2: 0.0192, k=3: 0.00232, k=4: 0.000283, k=5: 3.56e-05
+     kappa 28.8: ||U^k||, k=1..5: 0.173 0.0188 0.00224 0.000272 3.31e-05 | rho 0.122
+     kappa 29.0: ||U^k||, k=1..5: 0.173 0.0185 0.00221 0.000268 3.27e-05 | rho 0.122
+     kappa 28.6: ||U^k||, k=1..5: 0.172 0.019 0.00228 0.000276 3.36e-05 | rho 0.122
+     outside: kappa 13: Galerkin 0.217 (bound 0.109); kappa 14: Galerkin 0.191 (bound 0.110); kappa 15: Galerkin 0.167 (bound 0.110); kappa 33: Galerkin 0.163 (bound 0.129); kappa 34: Galerkin 0.179 (bound 0.131); kappa 35: Galerkin 0.188 (bound 0.132)
+ seed 1 (307 s) | table: floor/bound median 1.004 max 1.01 | Galerkin norm/bound median 1.173 max 1.62 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.136, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 32.0: Galerkin 0.207, floor 0.128, bound 0.128, oracle 0.130, resonance 2.6e-03; kappa 16.0: Galerkin 0.174, floor 0.112, bound 0.111, oracle 0.114, resonance 1.1e-03; kappa 31.8: Galerkin 0.199, floor 0.128, bound 0.127, oracle 0.130, resonance 2.5e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.003, max 1.01 | largest ||U^k|| inside: k=1: 0.207, k=2: 0.0192, k=3: 0.00232, k=4: 0.00029, k=5: 3.65e-05
+     kappa 32.0: ||U^k||, k=1..5: 0.207 0.0189 0.00232 0.00029 3.65e-05 | rho 0.126
+     kappa 16.0: ||U^k||, k=1..5: 0.174 0.0144 0.00156 0.000172 1.91e-05 | rho 0.111
+     kappa 31.8: ||U^k||, k=1..5: 0.199 0.0186 0.0023 0.000287 3.61e-05 | rho 0.126
+     outside: kappa 13: Galerkin 0.272 (bound 0.109); kappa 14: Galerkin 0.226 (bound 0.110); kappa 15: Galerkin 0.191 (bound 0.110); kappa 33: Galerkin 0.229 (bound 0.129); kappa 34: Galerkin 0.228 (bound 0.131); kappa 35: Galerkin 0.216 (bound 0.132)
+exp27 R1 const single: EXACT objective, 100000 steps
+ seed 0 (150 s) | table: floor/bound median 1.000 max 1.00 | Galerkin norm/bound median 1.041 max 1.27 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.123, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 16.0: Galerkin 0.141, floor 0.111, bound 0.111, oracle 0.114, resonance 1.1e-03; kappa 16.2: Galerkin 0.137, floor 0.111, bound 0.111, oracle 0.114, resonance 1.1e-03; kappa 16.4: Galerkin 0.134, floor 0.111, bound 0.111, oracle 0.114, resonance 1.2e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 0.998, max 1.00 | largest ||U^k|| inside: k=1: 0.152, k=2: 0.0177, k=3: 0.00222, k=4: 0.000281, k=5: 3.56e-05
+     kappa 16.0: ||U^k||, k=1..5: 0.141 0.0133 0.00147 0.000162 1.8e-05 | rho 0.111
+     kappa 16.2: ||U^k||, k=1..5: 0.137 0.0133 0.00146 0.000162 1.8e-05 | rho 0.111
+     kappa 16.4: ||U^k||, k=1..5: 0.134 0.0132 0.00146 0.000162 1.8e-05 | rho 0.111
+     outside: kappa 13: Galerkin 0.255 (bound 0.109); kappa 14: Galerkin 0.205 (bound 0.110); kappa 15: Galerkin 0.167 (bound 0.110); kappa 33: Galerkin 0.160 (bound 0.129); kappa 34: Galerkin 0.172 (bound 0.131); kappa 35: Galerkin 0.184 (bound 0.132)
+ seed 1 (149 s) | table: floor/bound median 1.000 max 1.00 | Galerkin norm/bound median 1.038 max 1.21 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.122, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 16.0: Galerkin 0.134, floor 0.111, bound 0.111, oracle 0.114, resonance 1.1e-03; kappa 32.0: Galerkin 0.152, floor 0.128, bound 0.128, oracle 0.130, resonance 2.6e-03; kappa 31.8: Galerkin 0.151, floor 0.127, bound 0.127, oracle 0.130, resonance 2.5e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 0.998, max 1.00 | largest ||U^k|| inside: k=1: 0.152, k=2: 0.0177, k=3: 0.00222, k=4: 0.000281, k=5: 3.56e-05
+     kappa 16.0: ||U^k||, k=1..5: 0.134 0.0131 0.00145 0.00016 1.77e-05 | rho 0.111
+     kappa 32.0: ||U^k||, k=1..5: 0.152 0.0177 0.00222 0.000281 3.56e-05 | rho 0.127
+     kappa 31.8: ||U^k||, k=1..5: 0.151 0.0177 0.00222 0.00028 3.54e-05 | rho 0.127
+     outside: kappa 13: Galerkin 0.243 (bound 0.109); kappa 14: Galerkin 0.200 (bound 0.110); kappa 15: Galerkin 0.162 (bound 0.110); kappa 33: Galerkin 0.158 (bound 0.129); kappa 34: Galerkin 0.168 (bound 0.131); kappa 35: Galerkin 0.179 (bound 0.132)
+exp27 R1 const param: minibatch 128 per wavenumber, 100000 steps
+ seed 0 (1244 s) | table: floor/bound median 1.002 max 1.00 | Galerkin norm/bound median 1.033 max 1.08 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.120, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 16.0: Galerkin 0.120, floor 0.111, bound 0.111, oracle 0.114, resonance 1.1e-03; kappa 16.2: Galerkin 0.119, floor 0.111, bound 0.111, oracle 0.114, resonance 1.1e-03; kappa 16.4: Galerkin 0.119, floor 0.111, bound 0.111, oracle 0.114, resonance 1.2e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 0.998, max 1.00 | largest ||U^k|| inside: k=1: 0.134, k=2: 0.0169, k=3: 0.00214, k=4: 0.000272, k=5: 3.46e-05
+     kappa 16.0: ||U^k||, k=1..5: 0.12 0.0132 0.00146 0.000162 1.79e-05 | rho 0.111
+     kappa 16.2: ||U^k||, k=1..5: 0.119 0.0131 0.00146 0.000162 1.8e-05 | rho 0.111
+     kappa 16.4: ||U^k||, k=1..5: 0.119 0.0131 0.00146 0.000162 1.8e-05 | rho 0.111
+     outside: kappa 13: Galerkin 0.116 (bound 0.109); kappa 14: Galerkin 0.118 (bound 0.110); kappa 15: Galerkin 0.120 (bound 0.110); kappa 33: Galerkin 0.136 (bound 0.129); kappa 34: Galerkin 0.137 (bound 0.131); kappa 35: Galerkin 0.138 (bound 0.132)
+ seed 1 (1104 s) | table: floor/bound median 1.002 max 1.00 | Galerkin norm/bound median 1.038 max 1.07 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.123, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 25.4: Galerkin 0.128, floor 0.119, bound 0.119, oracle 0.122, resonance 1.9e-03; kappa 25.2: Galerkin 0.127, floor 0.119, bound 0.119, oracle 0.121, resonance 1.8e-03; kappa 25.6: Galerkin 0.128, floor 0.119, bound 0.119, oracle 0.122, resonance 2.0e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 1.000, max 1.00 | largest ||U^k|| inside: k=1: 0.129, k=2: 0.0164, k=3: 0.0021, k=4: 0.000268, k=5: 3.41e-05
+     kappa 25.4: ||U^k||, k=1..5: 0.128 0.015 0.00179 0.000213 2.53e-05 | rho 0.119
+     kappa 25.2: ||U^k||, k=1..5: 0.127 0.015 0.00178 0.000211 2.51e-05 | rho 0.119
+     kappa 25.6: ||U^k||, k=1..5: 0.128 0.0151 0.00179 0.000214 2.55e-05 | rho 0.119
+     outside: kappa 13: Galerkin 0.111 (bound 0.109); kappa 14: Galerkin 0.114 (bound 0.110); kappa 15: Galerkin 0.116 (bound 0.110); kappa 33: Galerkin 0.132 (bound 0.129); kappa 34: Galerkin 0.136 (bound 0.131); kappa 35: Galerkin 0.138 (bound 0.132)
+exp27 R1 const param: EXACT objective, 100000 steps
+ seed 0 (808 s) | table: floor/bound median 1.000 max 1.00 | Galerkin norm/bound median 1.023 max 1.03 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.120, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 18.6: Galerkin 0.116, floor 0.113, bound 0.113, oracle 0.115, resonance 1.2e-03; kappa 18.8: Galerkin 0.116, floor 0.113, bound 0.113, oracle 0.115, resonance 1.3e-03; kappa 18.4: Galerkin 0.116, floor 0.113, bound 0.113, oracle 0.115, resonance 1.2e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 0.998, max 1.00 | largest ||U^k|| inside: k=1: 0.13, k=2: 0.0166, k=3: 0.00211, k=4: 0.000268, k=5: 3.41e-05
+     kappa 18.6: ||U^k||, k=1..5: 0.116 0.013 0.00147 0.000165 1.86e-05 | rho 0.113
+     kappa 18.8: ||U^k||, k=1..5: 0.116 0.0131 0.00147 0.000166 1.87e-05 | rho 0.113
+     kappa 18.4: ||U^k||, k=1..5: 0.116 0.013 0.00146 0.000164 1.85e-05 | rho 0.112
+     outside: kappa 13: Galerkin 0.111 (bound 0.109); kappa 14: Galerkin 0.111 (bound 0.110); kappa 15: Galerkin 0.113 (bound 0.110); kappa 33: Galerkin 0.132 (bound 0.129); kappa 34: Galerkin 0.134 (bound 0.131); kappa 35: Galerkin 0.136 (bound 0.132)
+ seed 1 (751 s) | table: floor/bound median 1.000 max 1.00 | Galerkin norm/bound median 1.026 max 1.03 | ||U|| < 1 at 81 of 81 (oracle: 81) | median Galerkin norm 0.121, median bound 0.118 | amplified modes 5..10
+     worst inside: kappa 22.2: Galerkin 0.119, floor 0.116, bound 0.116, oracle 0.118, resonance 1.6e-03; kappa 22.0: Galerkin 0.119, floor 0.116, bound 0.116, oracle 0.118, resonance 1.5e-03; kappa 22.4: Galerkin 0.119, floor 0.116, bound 0.116, oracle 0.118, resonance 1.7e-03
+     rho < 1 at 81 of 81, ||U^2|| < 1 at 81 of 81 | rho/bound: median 0.998, max 1.00 | largest ||U^k|| inside: k=1: 0.13, k=2: 0.0165, k=3: 0.0021, k=4: 0.000267, k=5: 3.39e-05
+     kappa 22.2: ||U^k||, k=1..5: 0.119 0.0138 0.00159 0.000184 2.12e-05 | rho 0.116
+     kappa 22.0: ||U^k||, k=1..5: 0.119 0.0137 0.00158 0.000183 2.11e-05 | rho 0.115
+     kappa 22.4: ||U^k||, k=1..5: 0.119 0.0138 0.0016 0.000185 2.14e-05 | rho 0.116
+     outside: kappa 13: Galerkin 0.111 (bound 0.109); kappa 14: Galerkin 0.112 (bound 0.110); kappa 15: Galerkin 0.113 (bound 0.110); kappa 33: Galerkin 0.131 (bound 0.129); kappa 34: Galerkin 0.134 (bound 0.131); kappa 35: Galerkin 0.136 (bound 0.132)

@@ -1,0 +1,13 @@
+=== run in the assistant's session, 26 November 2026 (minibatch 128, 1e5 steps, two seeds). Baseline with ridge 1e-8: exp26_results.txt (helm16, poisson1d)
+exp28 helm16: D1 kappa=16, 63 unknowns, 5 amplified modes (sigma >= 1: 5) | p = 16 | QR inside the loss, no ridge, minibatch 128, 100000 steps
+   seed 0 (103 s): bound 0.1015 | floor 0.1018, Galerkin norm 0.1018, rho 0.1018 | L 2.111e-03 (min 2.092e-03) | amplified modes met 5 of 5 | rank 16 | sigma_p/sigma_1 of T 7.9e-05 | steps skipped 0
+   seed 1 (103 s): bound 0.1015 | floor 0.1018, Galerkin norm 0.1021, rho 0.1017 | L 2.103e-03 (min 2.092e-03) | amplified modes met 5 of 5 | rank 16 | sigma_p/sigma_1 of T 5.2e-05 | steps skipped 0
+exp28 poisson1d: P1 kappa=0, 63 unknowns, 0 amplified modes (sigma >= 1: 0) | p = 32 | QR inside the loss, no ridge, minibatch 128, 100000 steps
+   seed 0 (116 s): bound 1.653e-05 | floor 0.0008969, Galerkin norm 0.0009899, rho 0.0007759 | L 1.614e-07 (min 1.613e-10) | amplified modes met 0 of 0 | rank 28 | sigma_p/sigma_1 of T 6.3e-11 | steps skipped 0
+   seed 1 (115 s): bound 1.653e-05 | floor 0.0008725, Galerkin norm 0.001133, rho 0.0006669 | L 1.590e-07 (min 1.613e-10) | amplified modes met 0 of 0 | rank 28 | sigma_p/sigma_1 of T 9.5e-11 | steps skipped 0
+exp28 helm16: D1 kappa=16, 63 unknowns, 5 amplified modes (sigma >= 1: 5) | p = 16 | ridge 1e-12, minibatch 128, 100000 steps
+   seed 0 (100 s): bound 0.1015 | floor 0.7027, Galerkin norm 6.208, rho 0.7049 | L 1.477e-01 (min 2.092e-03) | amplified modes met 5 of 5 | rank 8 | sigma_p/sigma_1 of T 5.2e-17 | steps skipped 0
+   seed 1 (100 s): bound 0.1015 | floor 1.009, Galerkin norm 1.01, rho 1.009 | L 4.439e-01 (min 2.092e-03) | amplified modes met 4 of 5 | rank 4 | sigma_p/sigma_1 of T 3.5e-17 | steps skipped 0
+exp28 poisson1d: P1 kappa=0, 63 unknowns, 0 amplified modes (sigma >= 1: 0) | p = 32 | ridge 1e-12, minibatch 128, 100000 steps
+   seed 0 (117 s): bound 1.653e-05 | floor 0.772, Galerkin norm 0.7895, rho 0.7873 | L 3.540e-01 (min 1.613e-10) | amplified modes met 0 of 0 | rank 5 | sigma_p/sigma_1 of T 6.8e-18 | steps skipped 0
+   seed 1 (116 s): bound 1.653e-05 | floor 0.8399, Galerkin norm 0.8535, rho 0.8519 | L 4.650e-01 (min 1.613e-10) | amplified modes met 0 of 0 | rank 4 | sigma_p/sigma_1 of T 6.0e-18 | steps skipped 0

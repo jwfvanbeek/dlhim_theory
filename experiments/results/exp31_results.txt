@@ -1,0 +1,63 @@
+=== run in the assistant's session, 26 November 2026 (two cores; OMP_NUM_THREADS=1)
+exp31 pdim: D1 kappa=32, 127 unknowns, 10 amplified modes (sigma >= 1: 10) | minibatch 128, 100000 steps
+   p =  8 seed 0 (147 s): bound 1.049 | floor 1.052, Galerkin norm 1.06, rho 1.05 | L 4.555e-01 (min 4.550e-01) | amplified modes met 8 of 10 | rank 8
+   p =  8 seed 1 (149 s): bound 1.049 | floor 1.05, Galerkin norm 1.053, rho 1.05 | L 4.552e-01 (min 4.550e-01) | amplified modes met 8 of 10 | rank 8
+   p = 10 seed 0 (148 s): bound 0.9663 | floor 0.9665, Galerkin norm 0.9783, rho 0.9661 | L 3.508e-01 (min 3.507e-01) | amplified modes met 10 of 10 | rank 10
+   p = 10 seed 1 (151 s): bound 0.9663 | floor 0.969, Galerkin norm 2.385, rho 0.9586 | L 3.512e-01 (min 3.507e-01) | amplified modes met 10 of 10 | rank 10
+   p = 13 seed 0 (158 s): bound 0.8278 | floor 0.8285, Galerkin norm 1.215, rho 0.8229 | L 2.255e-01 (min 2.253e-01) | amplified modes met 10 of 10 | rank 13
+   p = 13 seed 1 (156 s): bound 0.8278 | floor 0.8302, Galerkin norm 1.2, rho 0.8259 | L 2.256e-01 (min 2.253e-01) | amplified modes met 10 of 10 | rank 13
+exp31 joint poisson: P1 kappa=0, 63 unknowns, 0 amplified modes (sigma >= 1: 0) | p = 32 | bound 1.653e-05 | minibatch 128, STEPS = 100000, BSCALE = 0.01
+ seed 0 (a) trunk on L (122 s): bound 1.653e-05 | floor 0.0001762, Galerkin norm 0.0005324, rho 2.121e-05 | L 1.725e-08 (min 1.613e-10) | amplified modes met 0 of 0 | rank 32
+        (a1) Galerkin branch:               norm 0.0005324 (32.2 x bound), rho 2.121e-05
+        (a2) branch trained on F, step   10000: norm 0.3968 (2.4e+04 x bound), rho 0.3911 (4 s)
+        (a2) branch trained on F, step   50000: norm 0.009318 (564 x bound), rho 0.001036 (22 s)
+        (a2) branch trained on F, step  100000: norm 0.01533 (927 x bound), rho 0.001547 (42 s)
+        (b) joint on F, step   20000: norm 0.1551 (9.38e+03 x bound), rho 0.04663 | its trunk: floor 0.01869, with Galerkin branch norm 0.03056, rho 0.0161, rank 32 (23 s)
+        (b) joint on F, step  100000: norm 0.05656 (3.42e+03 x bound), rho 0.01358 | its trunk: floor 0.006349, with Galerkin branch norm 0.01618, rho 0.005417, rank 32 (111 s)
+        (b) joint on F, step  200000: norm 0.03185 (1.93e+03 x bound), rho 0.008456 | its trunk: floor 0.004948, with Galerkin branch norm 0.01253, rho 0.004235, rank 32 (223 s)
+ seed 1 (a) trunk on L (121 s): bound 1.653e-05 | floor 0.0002442, Galerkin norm 0.001387, rho 1.869e-05 | L 5.612e-08 (min 1.613e-10) | amplified modes met 0 of 0 | rank 32
+        (a1) Galerkin branch:               norm 0.001387 (83.9 x bound), rho 1.869e-05
+        (a2) branch trained on F, step   10000: norm 0.4019 (2.43e+04 x bound), rho 0.3973 (4 s)
+        (a2) branch trained on F, step   50000: norm 0.01898 (1.15e+03 x bound), rho 0.001326 (21 s)
+        (a2) branch trained on F, step  100000: norm 0.01693 (1.02e+03 x bound), rho 0.001616 (43 s)
+        (b) joint on F, step   20000: norm 0.1513 (9.15e+03 x bound), rho 0.04529 | its trunk: floor 0.01078, with Galerkin branch norm 0.02158, rho 0.008367, rank 32 (23 s)
+        (b) joint on F, step  100000: norm 0.05019 (3.04e+03 x bound), rho 0.01341 | its trunk: floor 0.007292, with Galerkin branch norm 0.01464, rho 0.006559, rank 32 (113 s)
+        (b) joint on F, step  200000: norm 0.02942 (1.78e+03 x bound), rho 0.008418 | its trunk: floor 0.004088, with Galerkin branch norm 0.01053, rho 0.003198, rank 32 (226 s)
+exp31 joint helm16: D1 kappa=16, 63 unknowns, 5 amplified modes (sigma >= 1: 5) | p = 16 | bound 0.1015 | minibatch 128, STEPS = 100000, BSCALE = 0.01
+ seed 0 (a) trunk on L (103 s): bound 0.1015 | floor 0.102, Galerkin norm 0.1022, rho 0.102 | L 2.115e-03 (min 2.092e-03) | amplified modes met 5 of 5 | rank 16
+        (a1) Galerkin branch:               norm 0.1022 (1.01 x bound), rho 0.102
+        (a2) branch trained on F, step   10000: norm 0.2837 (2.8 x bound), rho 0.2755 (4 s)
+        (a2) branch trained on F, step   50000: norm 0.102 (1.01 x bound), rho 0.1018 (20 s)
+        (a2) branch trained on F, step  100000: norm 0.102 (1.01 x bound), rho 0.1018 (40 s)
+        (b) joint on F, step   20000: norm 0.1016 (1 x bound), rho 0.1015 | its trunk: floor 0.1015, with Galerkin branch norm 0.1018, rho 0.1016, rank 16 (20 s)
+        (b) joint on F, step  100000: norm 0.1015 (1 x bound), rho 0.1015 | its trunk: floor 0.1015, with Galerkin branch norm 0.1018, rho 0.1015, rank 16 (100 s)
+        (b) joint on F, step  200000: norm 0.1015 (1 x bound), rho 0.1014 | its trunk: floor 0.1015, with Galerkin branch norm 0.1051, rho 0.1013, rank 16 (201 s)
+ seed 1 (a) trunk on L (98 s): bound 0.1015 | floor 0.1018, Galerkin norm 0.1026, rho 0.1017 | L 2.104e-03 (min 2.092e-03) | amplified modes met 5 of 5 | rank 16
+        (a1) Galerkin branch:               norm 0.1026 (1.01 x bound), rho 0.1017
+        (a2) branch trained on F, step   10000: norm 0.2443 (2.41 x bound), rho 0.2229 (4 s)
+        (a2) branch trained on F, step   50000: norm 0.1018 (1 x bound), rho 0.1017 (19 s)
+        (a2) branch trained on F, step  100000: norm 0.1018 (1 x bound), rho 0.1017 (39 s)
+        (b) joint on F, step   20000: norm 0.1016 (1 x bound), rho 0.1015 | its trunk: floor 0.1015, with Galerkin branch norm 0.1016, rho 0.1015, rank 16 (20 s)
+        (b) joint on F, step  100000: norm 0.1015 (1 x bound), rho 0.1014 | its trunk: floor 0.1015, with Galerkin branch norm 0.1046, rho 0.1013, rank 16 (104 s)
+        (b) joint on F, step  200000: norm 0.1015 (1 x bound), rho 0.1015 | its trunk: floor 0.1015, with Galerkin branch norm 0.1021, rho 0.1015, rank 16 (206 s)
+exp31 varcoef coef: N = 63, p = 16, 4 coefficients per step, minibatch 128 each, 100000 steps
+ seed 0 (396 s): bound 0.083 to 0.085 (median 0.0843) | floor: median 0.0845, floor/bound median 1.003 max 1.006 | Galerkin cycle (energy norm): median 0.0847, norm/bound median 1.008 max 1.014 | rho median 0.0845 max 0.0849 | rank 16 to 16
+ seed 1 (391 s): bound 0.083 to 0.085 (median 0.0843) | floor: median 0.0846, floor/bound median 1.002 max 1.008 | Galerkin cycle (energy norm): median 0.0849, norm/bound median 1.007 max 1.019 | rho median 0.0846 max 0.0848 | rank 16 to 16
+exp31 varcoef fixed: N = 63, p = 16, 4 coefficients per step, minibatch 128 each, 100000 steps
+ seed 0 (383 s): bound 0.083 to 0.085 (median 0.0843) | floor: median 0.0883, floor/bound median 1.053 max 1.115 | Galerkin cycle (energy norm): median 0.0924, norm/bound median 1.103 max 1.374 | rho median 0.0880 max 0.0934 | rank 16 to 16
+ seed 1 (392 s): bound 0.083 to 0.085 (median 0.0843) | floor: median 0.0891, floor/bound median 1.058 max 1.108 | Galerkin cycle (energy norm): median 0.0931, norm/bound median 1.109 max 1.545 | rho median 0.0888 max 0.0951 | rank 16 to 16
+
+=== 27 November 2026, session: pdim and varcoef with the EXACT objective (EXACT=1)
+exp31 pdim: D1 kappa=32, 127 unknowns, 10 amplified modes (sigma >= 1: 10) | EXACT objective, matrix-free, 100000 steps
+   p =  8 seed 0 (123 s): bound 1.049 | floor 1.049, Galerkin norm 1.049, rho 1.049 | L 4.550e-01 (min 4.550e-01) | amplified modes met 8 of 10 | rank 8
+   p =  8 seed 1 (116 s): bound 1.049 | floor 1.049, Galerkin norm 1.049, rho 1.049 | L 4.550e-01 (min 4.550e-01) | amplified modes met 8 of 10 | rank 8
+   p = 10 seed 0 (122 s): bound 0.9663 | floor 0.9663, Galerkin norm 0.9663, rho 0.9663 | L 3.507e-01 (min 3.507e-01) | amplified modes met 10 of 10 | rank 10
+   p = 10 seed 1 (124 s): bound 0.9663 | floor 0.9663, Galerkin norm 0.9663, rho 0.9663 | L 3.507e-01 (min 3.507e-01) | amplified modes met 10 of 10 | rank 10
+   p = 13 seed 0 (131 s): bound 0.8278 | floor 0.8278, Galerkin norm 0.8278, rho 0.8278 | L 2.253e-01 (min 2.253e-01) | amplified modes met 10 of 10 | rank 13
+   p = 13 seed 1 (129 s): bound 0.8278 | floor 0.8278, Galerkin norm 0.8278, rho 0.8278 | L 2.253e-01 (min 2.253e-01) | amplified modes met 10 of 10 | rank 13
+exp31 varcoef coef: N = 63, p = 16, 4 coefficients per step, EXACT objective for each coefficient, 100000 steps
+ seed 0 (321 s): bound 0.083 to 0.085 (median 0.0843) | floor: median 0.0844, floor/bound median 1.000 max 1.004 | Galerkin cycle (energy norm): median 0.0845, norm/bound median 1.001 max 1.005 | rho median 0.0844 max 0.0846 | rank 16 to 16
+ seed 1 (327 s): bound 0.083 to 0.085 (median 0.0843) | floor: median 0.0843, floor/bound median 1.000 max 1.000 | Galerkin cycle (energy norm): median 0.0844, norm/bound median 1.000 max 1.001 | rho median 0.0843 max 0.0846 | rank 16 to 16
+exp31 varcoef fixed: N = 63, p = 16, 4 coefficients per step, EXACT objective for each coefficient, 100000 steps
+ seed 0 (314 s): bound 0.083 to 0.085 (median 0.0843) | floor: median 0.0891, floor/bound median 1.060 max 1.104 | Galerkin cycle (energy norm): median 0.0929, norm/bound median 1.106 max 1.449 | rho median 0.0888 max 0.0944 | rank 16 to 16
+ seed 1 (321 s): bound 0.083 to 0.085 (median 0.0843) | floor: median 0.0886, floor/bound median 1.049 max 1.127 | Galerkin cycle (energy norm): median 0.0929, norm/bound median 1.104 max 1.379 | rho median 0.0883 max 0.0932 | rank 16 to 16

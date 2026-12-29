@@ -1,0 +1,12 @@
+Lemma 11: count                           0.0e+00
+Prop 6: identity                          2.0e-15
+Prop 8/(15): splitting, relative          2.3e-14
+(10): max gamma - norm                   -2.3e-01
+Thm 9/(16): bound - norm                 -2.4e+00
+floor - norm                             -2.2e+00
+(22): trace formula                       3.3e-15
+min L - L                                -3.0e-01
+L + J = |U|_F^2/|X|_F^2, relative         8.9e-16
+(19): optimal branch                      1.5e-14
+Prop 13: norm = bound                     1.1e-15
+Prop 13: rho = bound                      1.2e-15

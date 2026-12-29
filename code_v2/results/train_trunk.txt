@@ -1,0 +1,2 @@
+poisson seed 0 steps 100000: bound 1.6532e-05 floor 4.7684e-05 Galerkin norm 4.7684e-05 rho 2.0716e-05 [64 s]
+h16 seed 0 steps 100000: bound 0.10146 floor 0.10146 Galerkin norm 0.10146 rho 0.10146 [54 s]
